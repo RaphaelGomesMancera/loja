@@ -1,11 +1,197 @@
-/* Exportado em 15/12/2026, 18:39:58 */
+/* Exportado em 15/12/2026, 19:32:07 */
 window.MB_PRODUCTS = [
   {
-    "id": "brasil-2026-titular",
-    "team": "Brasil",
-    "season": "2026",
+    "id": "liverpool-2025-titular",
+    "team": "Liverpool",
+    "season": "2026/27",
     "model": "Titular",
-    "category": "selecoes",
+    "category": "europeias",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 119.9,
+    "images": [
+      "assets/produtos/liverpool-2025-titular-0-mxp9yvviqxio.jpg",
+      "assets/produtos/liverpool-2025-titular-1-mxp9yvvikvl9.jpg"
+    ],
+    "art": {
+      "c1": "#c8102e",
+      "c2": "#f5f5f5",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "createdAt": 1797373790232,
+    "badge": "",
+    "description": ""
+  },
+  {
+    "id": "man-city-2025-titular",
+    "team": "Manchester City",
+    "season": "2026/27",
+    "model": "Titular",
+    "category": "europeias",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 119.9,
+    "images": [
+      "assets/produtos/man-city-2025-titular-0-mxp9yvviy01e.jpg",
+      "assets/produtos/man-city-2025-titular-1-mxp9yvviel77.jpg"
+    ],
+    "art": {
+      "c1": "#6cabdd",
+      "c2": "#f5f5f5",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "createdAt": 1797373716545,
+    "badge": "",
+    "description": ""
+  },
+  {
+    "id": "barcelona-2025-titular",
+    "team": "Barcelona",
+    "season": "2026/27",
+    "model": "Titular",
+    "category": "europeias",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 119.9,
+    "images": [
+      "assets/produtos/barcelona-2025-titular-0-mxp9yvvipvc7.jpg",
+      "assets/produtos/barcelona-2025-titular-1-mxp9yvvih1og.jpg"
+    ],
+    "art": {
+      "c1": "#a50044",
+      "c2": "#004d98",
+      "c3": "#111111",
+      "pattern": "stripes"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "createdAt": 1797373657018,
+    "badge": "",
+    "description": ""
+  },
+  {
+    "id": "real-madrid-2025-titular",
+    "team": "Real Madrid",
+    "season": "2026/27",
+    "model": "Titular",
+    "category": "europeias",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 119.9,
+    "images": [
+      "assets/produtos/real-madrid-2025-titular-0-mxp9yvvi7xsk.jpg",
+      "assets/produtos/real-madrid-2025-titular-1-mxp9yvviw13x.jpg"
+    ],
+    "art": {
+      "c1": "#f5f5f5",
+      "c2": "#d9b34c",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": true,
+    "createdAt": 1797373564618,
+    "badge": "",
+    "description": ""
+  },
+  {
+    "id": "barcelona-2009-retro",
+    "team": "Barcelona",
+    "season": "2026/27",
+    "model": "Terceira",
+    "category": "europeias",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 119.9,
+    "images": [
+      "assets/produtos/barcelona-2009-retro-0-mxp9yvvi02w9.jpg",
+      "assets/produtos/barcelona-2009-retro-1-mxp9yvvibq0x.jpg"
+    ],
+    "art": {
+      "c1": "#a50044",
+      "c2": "#004d98",
+      "c3": "#111111",
+      "pattern": "stripes"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "createdAt": 1797373517931,
+    "badge": "Terceira",
+    "description": ""
+  },
+  {
+    "id": "manchester-united-2026-27-reserva-wdui",
+    "team": "Manchester United",
+    "season": "2026/27",
+    "model": "Reserva",
+    "category": "europeias",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 119.9,
+    "images": [
+      "assets/produtos/manchester-united-2026-27-reserva-wdui-0-mxp9yvviue55.jpg",
+      "assets/produtos/manchester-united-2026-27-reserva-wdui-1-mxp9yvvibcdn.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797373398148
+  },
+  {
+    "id": "flamengo-1981-retro",
+    "team": "Flamengo",
+    "season": "2026/27",
+    "model": "Treino",
+    "category": "brasileiros",
     "sizes": [
       "P",
       "M",
@@ -15,100 +201,28 @@ window.MB_PRODUCTS = [
     ],
     "price": 109.9,
     "images": [
-      "assets/brasil-camisa.jpg"
+      "assets/produtos/flamengo-1981-retro-0-mxp9yvvic826.jpg",
+      "assets/produtos/flamengo-1981-retro-1-mxp9yvvivj4c.jpg"
     ],
-    "art": {
-      "c1": "#f6d20f",
-      "c2": "#0b7a5a",
-      "pattern": "solid"
-    },
-    "active": true,
-    "soldOut": false,
-    "featured": true,
-    "createdAt": 0,
-    "description": "Camisa amarela da Seleção Brasileira, modelo titular."
-  },
-  {
-    "id": "flamengo-2025-titular",
-    "team": "Flamengo",
-    "season": "2025",
-    "model": "Titular",
-    "category": "brasileiros",
-    "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG",
-      "G1"
-    ],
-    "price": 109.9,
-    "images": [],
     "art": {
       "c1": "#c8102e",
       "c2": "#111111",
+      "c3": "#111111",
       "pattern": "hoops"
     },
     "active": true,
     "soldOut": false,
-    "featured": true,
-    "createdAt": 0
-  },
-  {
-    "id": "corinthians-2025-titular",
-    "team": "Corinthians",
-    "season": "2025",
-    "model": "Titular",
-    "category": "brasileiros",
-    "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG",
-      "G1"
-    ],
-    "price": 109.9,
-    "images": [],
-    "art": {
-      "c1": "#f5f5f5",
-      "c2": "#111111",
-      "pattern": "solid"
-    },
-    "active": true,
-    "soldOut": false,
-    "featured": true,
-    "createdAt": 0
-  },
-  {
-    "id": "palmeiras-2025-titular",
-    "team": "Palmeiras",
-    "season": "2025",
-    "model": "Titular",
-    "category": "brasileiros",
-    "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG",
-      "G1"
-    ],
-    "price": 109.9,
-    "images": [],
-    "art": {
-      "c1": "#0b6b3a",
-      "c2": "#e8e8e8",
-      "pattern": "solid"
-    },
-    "active": true,
-    "soldOut": false,
     "featured": false,
-    "createdAt": 0
+    "createdAt": 1797373163898,
+    "badge": "Treino",
+    "description": ""
   },
   {
-    "id": "sao-paulo-2025-titular",
-    "team": "São Paulo",
-    "season": "2025",
-    "model": "Titular",
-    "category": "brasileiros",
+    "id": "brasil-1970-retro",
+    "team": "Brasil",
+    "season": "2002",
+    "model": "Retrô",
+    "category": "retros",
     "sizes": [
       "P",
       "M",
@@ -116,75 +230,30 @@ window.MB_PRODUCTS = [
       "GG",
       "G1"
     ],
-    "price": 109.9,
-    "images": [],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/brasil-1970-retro-0-mxp9yvviriar.jpg",
+      "assets/produtos/brasil-1970-retro-1-mxp9yvvi44wm.jpg"
+    ],
     "art": {
-      "c1": "#f5f5f5",
-      "c2": "#d4202a",
+      "c1": "#f2cf1d",
+      "c2": "#0b7a5a",
       "c3": "#111111",
-      "pattern": "chest"
-    },
-    "active": true,
-    "soldOut": false,
-    "featured": false,
-    "createdAt": 0
-  },
-  {
-    "id": "vasco-2025-titular",
-    "team": "Vasco",
-    "season": "2025",
-    "model": "Reserva",
-    "category": "brasileiros",
-    "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG",
-      "G1"
-    ],
-    "price": 109.9,
-    "images": [],
-    "art": {
-      "c1": "#111111",
-      "c2": "#f5f5f5",
-      "pattern": "sash"
-    },
-    "active": true,
-    "soldOut": false,
-    "featured": false,
-    "createdAt": 0
-  },
-  {
-    "id": "santos-2025-titular",
-    "team": "Santos",
-    "season": "2025",
-    "model": "Titular",
-    "category": "brasileiros",
-    "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG",
-      "G1"
-    ],
-    "price": 109.9,
-    "images": [],
-    "art": {
-      "c1": "#f5f5f5",
-      "c2": "#111111",
       "pattern": "solid"
     },
     "active": true,
     "soldOut": false,
     "featured": false,
-    "createdAt": 0
+    "createdAt": 1797372969995,
+    "badge": "Retrô",
+    "description": ""
   },
   {
-    "id": "argentina-2026-titular",
-    "team": "Argentina",
-    "season": "2026",
+    "id": "brasil-2026-reserva",
+    "team": "Vasco",
+    "season": "2026/27",
     "model": "Titular",
-    "category": "selecoes",
+    "category": "brasileiros",
     "sizes": [
       "P",
       "M",
@@ -193,16 +262,23 @@ window.MB_PRODUCTS = [
       "G1"
     ],
     "price": 109.9,
-    "images": [],
+    "images": [
+      "assets/produtos/brasil-2026-reserva-0-mxp9yvvi3e47.jpg",
+      "assets/produtos/brasil-2026-reserva-1-mxp9yvvim5lv.jpg",
+      "assets/produtos/brasil-2026-reserva-2-mxp9yvvioka5.jpg"
+    ],
     "art": {
-      "c1": "#7ec8ec",
-      "c2": "#f5f5f5",
-      "pattern": "stripes"
+      "c1": "#0d2f87",
+      "c2": "#f6d20f",
+      "c3": "#111111",
+      "pattern": "solid"
     },
     "active": true,
     "soldOut": false,
-    "featured": true,
-    "createdAt": 0
+    "featured": false,
+    "createdAt": 1797372781024,
+    "badge": "",
+    "description": ""
   },
   {
     "id": "portugal-2026-titular",
@@ -218,22 +294,29 @@ window.MB_PRODUCTS = [
       "G1"
     ],
     "price": 109.9,
-    "images": [],
+    "images": [
+      "assets/produtos/portugal-2026-titular-0-mxp9yvvixcua.jpg",
+      "assets/produtos/portugal-2026-titular-1-mxp9yvvigefk.jpg",
+      "assets/produtos/portugal-2026-titular-2-mxp9yvvidw7a.jpg"
+    ],
     "art": {
       "c1": "#b3122c",
       "c2": "#0b6b3a",
+      "c3": "#111111",
       "pattern": "solid"
     },
     "active": true,
     "soldOut": false,
     "featured": false,
-    "createdAt": 0
+    "createdAt": 1797372691053,
+    "badge": "",
+    "description": ""
   },
   {
-    "id": "brasil-2026-reserva",
-    "team": "Brasil",
+    "id": "argentina-2026-titular",
+    "team": "Argentina",
     "season": "2026",
-    "model": "Reserva",
+    "model": "Titular",
     "category": "selecoes",
     "sizes": [
       "P",
@@ -243,101 +326,30 @@ window.MB_PRODUCTS = [
       "G1"
     ],
     "price": 109.9,
-    "images": [],
-    "art": {
-      "c1": "#0d2f87",
-      "c2": "#f6d20f",
-      "pattern": "solid"
-    },
-    "active": true,
-    "soldOut": false,
-    "featured": false,
-    "createdAt": 0
-  },
-  {
-    "id": "brasil-1970-retro",
-    "team": "Brasil",
-    "season": "1970",
-    "model": "Retrô",
-    "category": "retros",
-    "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG",
-      "G1"
+    "images": [
+      "assets/produtos/argentina-2026-titular-0-mxp9yvvimuuy.jpg",
+      "assets/produtos/argentina-2026-titular-1-mxp9yvvip3lo.jpg",
+      "assets/produtos/argentina-2026-titular-2-mxp9yvvi6inp.jpg"
     ],
-    "price": 139.9,
-    "images": [],
     "art": {
-      "c1": "#f2cf1d",
-      "c2": "#0b7a5a",
-      "pattern": "solid"
-    },
-    "active": true,
-    "soldOut": false,
-    "featured": false,
-    "createdAt": 0,
-    "badge": "Retrô"
-  },
-  {
-    "id": "flamengo-1981-retro",
-    "team": "Flamengo",
-    "season": "1981",
-    "model": "Retrô",
-    "category": "retros",
-    "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG",
-      "G1"
-    ],
-    "price": 139.9,
-    "images": [],
-    "art": {
-      "c1": "#c8102e",
-      "c2": "#111111",
-      "pattern": "hoops"
-    },
-    "active": true,
-    "soldOut": false,
-    "featured": false,
-    "createdAt": 0,
-    "badge": "Retrô"
-  },
-  {
-    "id": "barcelona-2009-retro",
-    "team": "Barcelona",
-    "season": "2008/09",
-    "model": "Retrô",
-    "category": "retros",
-    "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG",
-      "G1"
-    ],
-    "price": 139.9,
-    "images": [],
-    "art": {
-      "c1": "#a50044",
-      "c2": "#004d98",
+      "c1": "#7ec8ec",
+      "c2": "#f5f5f5",
+      "c3": "#111111",
       "pattern": "stripes"
     },
     "active": true,
     "soldOut": false,
     "featured": false,
-    "createdAt": 0,
-    "badge": "Retrô"
+    "createdAt": 1797372605182,
+    "badge": "",
+    "description": ""
   },
   {
-    "id": "real-madrid-2025-titular",
-    "team": "Real Madrid",
-    "season": "2025/26",
-    "model": "Titular",
-    "category": "europeias",
+    "id": "santos-2025-titular",
+    "team": "Santos",
+    "season": "2026/27",
+    "model": "Terceira",
+    "category": "brasileiros",
     "sizes": [
       "P",
       "M",
@@ -345,24 +357,32 @@ window.MB_PRODUCTS = [
       "GG",
       "G1"
     ],
-    "price": 109.9,
-    "images": [],
+    "price": 169.9,
+    "images": [
+      "assets/produtos/santos-2025-titular-0-mxp9yvvivjmx.jpg",
+      "assets/produtos/santos-2025-titular-1-mxp9yvvir8ds.jpg",
+      "assets/produtos/santos-2025-titular-2-mxp9yvviy82q.jpg",
+      "assets/produtos/santos-2025-titular-3-mxp9yvvil2y4.jpg"
+    ],
     "art": {
       "c1": "#f5f5f5",
-      "c2": "#d9b34c",
+      "c2": "#111111",
+      "c3": "#111111",
       "pattern": "solid"
     },
     "active": true,
     "soldOut": false,
     "featured": true,
-    "createdAt": 0
+    "createdAt": 1797372470944,
+    "badge": "Terceira",
+    "description": ""
   },
   {
-    "id": "barcelona-2025-titular",
-    "team": "Barcelona",
-    "season": "2025/26",
-    "model": "Titular",
-    "category": "europeias",
+    "id": "vasco-2025-titular",
+    "team": "Palmeiras",
+    "season": "2026/27",
+    "model": "Reserva",
+    "category": "brasileiros",
     "sizes": [
       "P",
       "M",
@@ -371,23 +391,31 @@ window.MB_PRODUCTS = [
       "G1"
     ],
     "price": 109.9,
-    "images": [],
+    "images": [
+      "assets/produtos/vasco-2025-titular-0-mxp9yvvind7g.jpg",
+      "assets/produtos/vasco-2025-titular-1-mxp9yvvi4tyo.jpg",
+      "assets/produtos/vasco-2025-titular-2-mxp9yvvidgwn.jpg",
+      "assets/produtos/vasco-2025-titular-3-mxp9yvvi2dk5.jpg"
+    ],
     "art": {
-      "c1": "#a50044",
-      "c2": "#004d98",
-      "pattern": "stripes"
+      "c1": "#111111",
+      "c2": "#f5f5f5",
+      "c3": "#111111",
+      "pattern": "sash"
     },
     "active": true,
     "soldOut": false,
     "featured": false,
-    "createdAt": 0
+    "createdAt": 1797372282277,
+    "badge": "",
+    "description": ""
   },
   {
-    "id": "man-city-2025-titular",
-    "team": "Manchester City",
-    "season": "2025/26",
+    "id": "palmeiras-2025-titular",
+    "team": "Palmeiras",
+    "season": "2026/27",
     "model": "Titular",
-    "category": "europeias",
+    "category": "brasileiros",
     "sizes": [
       "P",
       "M",
@@ -396,23 +424,93 @@ window.MB_PRODUCTS = [
       "G1"
     ],
     "price": 109.9,
-    "images": [],
+    "images": [
+      "assets/produtos/palmeiras-2025-titular-0-mxp9yvvili8d.jpg",
+      "assets/produtos/palmeiras-2025-titular-1-mxp9yvvi5kjy.jpg"
+    ],
     "art": {
-      "c1": "#6cabdd",
-      "c2": "#f5f5f5",
+      "c1": "#0b6b3a",
+      "c2": "#e8e8e8",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": true,
+    "createdAt": 1797372147360,
+    "badge": "",
+    "description": ""
+  },
+  {
+    "id": "corinthians-2025-titular",
+    "team": "Corinthians",
+    "season": "2026/27",
+    "model": "Titular",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/corinthians-2025-titular-0-mxp9yvvipkp4.jpg",
+      "assets/produtos/corinthians-2025-titular-1-mxp9yvvimj05.jpg",
+      "assets/produtos/corinthians-2025-titular-2-mxp9yvvipynp.jpg"
+    ],
+    "art": {
+      "c1": "#f5f5f5",
+      "c2": "#111111",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": true,
+    "createdAt": 1797372007271,
+    "badge": "",
+    "description": ""
+  },
+  {
+    "id": "corinthians-2026-2027-reserva-7hlu",
+    "team": "Corinthians",
+    "season": "2026/27",
+    "model": "Reserva",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/corinthians-2026-2027-reserva-7hlu-0-mxp9yvvimo16.jpg",
+      "assets/produtos/corinthians-2026-2027-reserva-7hlu-1-mxp9yvviuw3n.jpg",
+      "assets/produtos/corinthians-2026-2027-reserva-7hlu-2-mxp9yvvi9rc1.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
       "pattern": "solid"
     },
     "active": true,
     "soldOut": false,
     "featured": false,
-    "createdAt": 0
+    "badge": "",
+    "description": "",
+    "createdAt": 1797371827696
   },
   {
-    "id": "liverpool-2025-titular",
-    "team": "Liverpool",
-    "season": "2025/26",
+    "id": "flamengo-2025-titular",
+    "team": "Flamengo",
+    "season": "2026/27",
     "model": "Titular",
-    "category": "europeias",
+    "category": "brasileiros",
     "sizes": [
       "P",
       "M",
@@ -421,15 +519,151 @@ window.MB_PRODUCTS = [
       "G1"
     ],
     "price": 109.9,
-    "images": [],
+    "images": [
+      "assets/produtos/flamengo-2025-titular-0-mxp9yvvi3xkm.jpg",
+      "assets/produtos/flamengo-2025-titular-1-mxp9yvviaib5.jpg",
+      "assets/produtos/flamengo-2025-titular-2-mxp9yvvi5ujw.jpg"
+    ],
     "art": {
       "c1": "#c8102e",
-      "c2": "#f5f5f5",
+      "c2": "#111111",
+      "c3": "#111111",
+      "pattern": "hoops"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": true,
+    "createdAt": 1797371672288,
+    "badge": "",
+    "description": ""
+  },
+  {
+    "id": "brasil-2026-titular-pb50",
+    "team": "Brasil",
+    "season": "2026",
+    "model": "Titular",
+    "category": "selecoes",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/brasil-2026-titular-pb50-0-mxp9yvvi2yx2.jpg",
+      "assets/produtos/brasil-2026-titular-pb50-1-mxp9yvvi6y8j.jpg",
+      "assets/produtos/brasil-2026-titular-pb50-2-mxp9yvvid824.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
       "pattern": "solid"
     },
     "active": true,
     "soldOut": false,
     "featured": false,
-    "createdAt": 0
+    "badge": "",
+    "description": "",
+    "createdAt": 1797371498594
+  },
+  {
+    "id": "sao-paulo-2026-2027-reserva-hqyd",
+    "team": "São Paulo",
+    "season": "2026/27",
+    "model": "Reserva",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/sao-paulo-2026-2027-reserva-hqyd-0-mxp9yvviqmbs.jpg",
+      "assets/produtos/sao-paulo-2026-2027-reserva-hqyd-1-mxp9yvvilwho.jpg",
+      "assets/produtos/sao-paulo-2026-2027-reserva-hqyd-2-mxp9yvvicbdu.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797371375768
+  },
+  {
+    "id": "sao-paulo-2025-titular",
+    "team": "São Paulo",
+    "season": "2026/27",
+    "model": "Titular",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/sao-paulo-2025-titular-0-mxp9yvviy8g3.jpg",
+      "assets/produtos/sao-paulo-2025-titular-1-mxp9yvvi86eb.jpg",
+      "assets/produtos/sao-paulo-2025-titular-2-mxp9yvviczvk.jpg",
+      "assets/produtos/sao-paulo-2025-titular-3-mxp9yvviwurs.jpg"
+    ],
+    "art": {
+      "c1": "#f5f5f5",
+      "c2": "#d4202a",
+      "c3": "#111111",
+      "pattern": "chest"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "createdAt": 1797371291199,
+    "badge": "",
+    "description": ""
+  },
+  {
+    "id": "sao-paulo-comemorativa-2026-2027-terceira-ncit",
+    "team": "São Paulo Comemorativa",
+    "season": "2026/27",
+    "model": "Terceira",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 149.9,
+    "images": [
+      "assets/produtos/sao-paulo-comemorativa-2026-2027-terceira-ncit-0-mxp9yvvijbn0.jpg",
+      "assets/produtos/sao-paulo-comemorativa-2026-2027-terceira-ncit-1-mxp9yvvif1ck.jpg",
+      "assets/produtos/sao-paulo-comemorativa-2026-2027-terceira-ncit-2-mxp9yvvinh5v.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": true,
+    "badge": "COMEMORATIVA",
+    "description": "",
+    "createdAt": 1797371120627
   }
 ];
