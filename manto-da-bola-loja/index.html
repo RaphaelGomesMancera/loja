@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Manto da Bola | Camisas de futebol do mundo todo</title>
+<meta name="description" content="Camisas de futebol de times brasileiros, seleções, retrôs e europeias. 3 camisas por R$ 279,90. Peça direto pelo WhatsApp.">
+<meta name="theme-color" content="#09090a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Manto da Bola — Seu time. Sua história. Seu manto.">
+<meta property="og:description" content="Camisas de futebol do mundo todo. 1 por R$109,90 · 2 por R$199,90 · 3 por R$279,90.">
+<meta property="og:image" content="assets/og.jpg">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Pedidos pelo <b>WhatsApp</b></span><span>Camisas de futebol do <b>mundo todo</b></span><span>3 camisas por <b>R$ 279,90</b></span></div></div>
+
+<header class="hd">
+  <div class="wrap">
+    <a class="brand" href="#/" aria-label="Manto da Bola — início"><img src="assets/logo.png" alt="Logotipo Manto da Bola" width="54" height="54"><span class="wm">Manto da Bola<small>Camisas do mundo todo</small></span></a>
+    <nav class="main" id="nav" aria-label="Principal">
+      <a href="#/" data-r="home">Início</a><a href="#/camisas" data-r="camisas">Camisas</a><a href="#/promocoes" data-r="promocoes">Promoções</a><a href="#/contato" data-r="contato">Contato</a>
+    </nav>
+    <div class="hd-actions">
+      <button class="iconbtn" data-act="open-search" aria-label="Pesquisar"></button>
+      <a class="iconbtn" href="#/favoritos" aria-label="Favoritos" id="favBtn"><span class="badge-n" id="favN"></span></a>
+      <button class="iconbtn" data-act="open-cart" aria-label="Abrir carrinho" id="cartBtn"><span class="badge-n" id="cartN"></span></button>
+      <a class="btn btn-ghost btn-sm hd-insta" id="instaBtn" target="_blank" rel="noopener"></a>
+      <button class="iconbtn burger" data-act="toggle-menu" aria-label="Menu" id="burger"></button>
+    </div>
+  </div>
+<div class="mnav" id="mnav">
+    <a href="#/" data-r="home">Início</a><a href="#/camisas" data-r="camisas">Camisas</a><a href="#/promocoes" data-r="promocoes">Promoções</a><a href="#/contato" data-r="contato">Contato</a><a href="#/combo">Monte seu combo</a>
+    <a class="btn btn-gold btn-block" id="mInsta" target="_blank" rel="noopener" style="font-size:17px"></a>
+  </div>
+</header>
+
+
+<main id="view"></main>
+<footer class="ft" id="footer"></footer>
+
+<div class="ov" id="ov" data-act="close-cart"></div>
+<aside id="cart" aria-label="Carrinho" aria-hidden="true"></aside>
+<div id="search" aria-hidden="true"></div>
+<div class="modal" id="modal"></div>
+<div id="toasts" aria-live="polite"></div>
+<a class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"></a>
+
+<script src="js/config.js"></script>
+<script src="data/products.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/store.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/views.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
