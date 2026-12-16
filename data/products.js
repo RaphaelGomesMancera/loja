@@ -1,5 +1,164 @@
-/* Exportado em 16/12/2026, 14:25:21 */
+/* Exportado em 16/12/2026, 15:33:54 */
 window.MB_PRODUCTS = [
+  {
+    "id": "palmeiras-2026-27-terceira-51sd",
+    "team": "Palmeiras",
+    "season": "2026/27",
+    "model": "Terceira",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/palmeiras-2026-27-terceira-51sd-0-mxqgxz3s6vua.jpg",
+      "assets/produtos/palmeiras-2026-27-terceira-51sd-1-mxqgxz3sf55z.jpg",
+      "assets/produtos/palmeiras-2026-27-terceira-51sd-2-mxqgxz3szdbl.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Terceira",
+    "description": "",
+    "createdAt": 1797445975472
+  },
+  {
+    "id": "corinthians-2026-27-terceira-ax43",
+    "team": "Corinthians",
+    "season": "2026/27",
+    "model": "Terceira",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/corinthians-2026-27-terceira-ax43-0-mxqgxz3togp3.jpg",
+      "assets/produtos/corinthians-2026-27-terceira-ax43-1-mxqgxz3tu25l.jpg",
+      "assets/produtos/corinthians-2026-27-terceira-ax43-2-mxqgxz3t2arb.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Terceira",
+    "description": "",
+    "createdAt": 1797445912760
+  },
+  {
+    "id": "bahia-2026-27-titular-r0gn",
+    "team": "Bahia",
+    "season": "2026/27",
+    "model": "Titular",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/bahia-2026-27-titular-r0gn-0-mxqgxz3t7ajc.jpg",
+      "assets/produtos/bahia-2026-27-titular-r0gn-1-mxqgxz3t8f53.jpg",
+      "assets/produtos/bahia-2026-27-titular-r0gn-2-mxqgxz3tu4zq.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797445777129
+  },
+  {
+    "id": "atletico-mineiro-2026-27-titular-9scc",
+    "team": "Atlético Mineiro",
+    "season": "2026/27",
+    "model": "Titular",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/atletico-mineiro-2026-27-titular-9scc-0-mxqgxz3th88i.jpg",
+      "assets/produtos/atletico-mineiro-2026-27-titular-9scc-1-mxqgxz3tcsdf.jpg",
+      "assets/produtos/atletico-mineiro-2026-27-titular-9scc-2-mxqgxz3t0atz.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797445725945
+  },
+  {
+    "id": "atletico-mineiro-2026-27-pre-jogo-iojj",
+    "team": "Atlético Mineiro",
+    "season": "2026/27",
+    "model": "Pré Jogo",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/atletico-mineiro-2026-27-pre-jogo-iojj-0-mxqgxz3tdqgy.jpg",
+      "assets/produtos/atletico-mineiro-2026-27-pre-jogo-iojj-1-mxqgxz3tuxka.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Pré jogo",
+    "description": "",
+    "createdAt": 1797445676634
+  },
   {
     "id": "juventus-2004-05-retro-n6st",
     "team": "Juventus",
@@ -68,7 +227,7 @@ window.MB_PRODUCTS = [
     "id": "bahia-2026-titular-fkor",
     "team": "Bahia",
     "season": "2026",
-    "model": "Titular",
+    "model": "Reserva",
     "category": "brasileiros",
     "sizes": [
       "P",
