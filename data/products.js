@@ -1,5 +1,162 @@
-/* Exportado em 16/12/2026, 09:26:51 */
+/* Exportado em 16/12/2026, 09:36:08 */
 window.MB_PRODUCTS = [
+  {
+    "id": "cruzeiro-2026-27-treino-8r53",
+    "team": "Cruzeiro",
+    "season": "2026/27",
+    "model": "Treino",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/cruzeiro-2026-27-treino-8r53-0-mxq45zo090em.jpg",
+      "assets/produtos/cruzeiro-2026-27-treino-8r53-1-mxq45zo0yze2.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Regata Treino",
+    "description": "",
+    "createdAt": 1797424536457
+  },
+  {
+    "id": "santa-cruz-2026-27-titular-47y8",
+    "team": "Santa Cruz",
+    "season": "2026/27",
+    "model": "Titular",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 169.9,
+    "images": [
+      "assets/produtos/santa-cruz-2026-27-titular-47y8-0-mxq45zo0ii9s.jpg",
+      "assets/produtos/santa-cruz-2026-27-titular-47y8-1-mxq45zo0ei4k.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797424491734
+  },
+  {
+    "id": "gremio-2026-27-terceira-4avn",
+    "team": "Grêmio",
+    "season": "2026/27",
+    "model": "Terceira",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/gremio-2026-27-terceira-4avn-0-mxq45zo067u4.jpg",
+      "assets/produtos/gremio-2026-27-terceira-4avn-1-mxq45zo0o36q.jpg",
+      "assets/produtos/gremio-2026-27-terceira-4avn-2-mxq45zo0wlle.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Terceira",
+    "description": "",
+    "createdAt": 1797424329640
+  },
+  {
+    "id": "cruzeiro-2026-27-treino-3rvu",
+    "team": "Cruzeiro",
+    "season": "2026/27",
+    "model": "Treino",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/cruzeiro-2026-27-treino-3rvu-0-mxq45zo06gkr.jpg",
+      "assets/produtos/cruzeiro-2026-27-treino-3rvu-1-mxq45zo0gt5o.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Treino",
+    "description": "",
+    "createdAt": 1797424241288
+  },
+  {
+    "id": "fluminense-2026-27-titular-0rid",
+    "team": "Fluminense",
+    "season": "2026/27",
+    "model": "Titular",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/fluminense-2026-27-titular-0rid-0-mxq45zo07ozd.jpg",
+      "assets/produtos/fluminense-2026-27-titular-0rid-1-mxq45zo0k8jw.jpg",
+      "assets/produtos/fluminense-2026-27-titular-0rid-2-mxq45zo0nf7y.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797424202761
+  },
   {
     "id": "botafogo-2026-27-reserva-jdh2",
     "team": "Botafogo",
