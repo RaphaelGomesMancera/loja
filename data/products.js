@@ -1,5 +1,229 @@
-/* Exportado em 16/12/2026, 18:52:09 */
+/* Exportado em 16/12/2026, 20:31:35 */
 window.MB_PRODUCTS = [
+  {
+    "id": "mexico-2026-titular-ne5b",
+    "team": "México",
+    "season": "2026",
+    "model": "Titular",
+    "category": "selecoes",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/mexico-2026-titular-ne5b-0-mxqrkk0wp5ci.jpg",
+      "assets/produtos/mexico-2026-titular-ne5b-1-mxqrkk0x746k.jpg",
+      "assets/produtos/mexico-2026-titular-ne5b-2-mxqrkk0xw2se.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Seleção",
+    "description": "",
+    "createdAt": 1797463789769
+  },
+  {
+    "id": "japao-2026-titular-wbxc",
+    "team": "Japão",
+    "season": "2026",
+    "model": "Titular",
+    "category": "selecoes",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/japao-2026-titular-wbxc-0-mxqrkk0xl9vm.jpg",
+      "assets/produtos/japao-2026-titular-wbxc-1-mxqrkk0x02na.jpg",
+      "assets/produtos/japao-2026-titular-wbxc-2-mxqrkk0xqyb6.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Seleção",
+    "description": "",
+    "createdAt": 1797463770517
+  },
+  {
+    "id": "espanha-2026-titular-k5x8",
+    "team": "Espanha",
+    "season": "2026",
+    "model": "Titular",
+    "category": "selecoes",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/espanha-2026-titular-k5x8-0-mxqrkk0x5jbg.jpg",
+      "assets/produtos/espanha-2026-titular-k5x8-1-mxqrkk0xgzuc.jpg",
+      "assets/produtos/espanha-2026-titular-k5x8-2-mxqrkk0xm4ck.jpg",
+      "assets/produtos/espanha-2026-titular-k5x8-3-mxqrkk0xutp3.jpg",
+      "assets/produtos/espanha-2026-titular-k5x8-4-mxqrkk0xahmm.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Seleção",
+    "description": "",
+    "createdAt": 1797463745705
+  },
+  {
+    "id": "noruega-2026-titular-hhzy",
+    "team": "Noruega",
+    "season": "2026",
+    "model": "Titular",
+    "category": "selecoes",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/noruega-2026-titular-hhzy-0-mxqrkk0xed1l.jpg",
+      "assets/produtos/noruega-2026-titular-hhzy-1-mxqrkk0xgty3.jpg",
+      "assets/produtos/noruega-2026-titular-hhzy-2-mxqrkk0xhdnn.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Seleção",
+    "description": "",
+    "createdAt": 1797463718269
+  },
+  {
+    "id": "colombia-2026-titular-jkby",
+    "team": "Colombia",
+    "season": "2026",
+    "model": "Titular",
+    "category": "selecoes",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/colombia-2026-titular-jkby-0-mxqrkk0x2d8u.jpg",
+      "assets/produtos/colombia-2026-titular-jkby-1-mxqrkk0xjv5k.jpg",
+      "assets/produtos/colombia-2026-titular-jkby-2-mxqrkk0xd4od.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Seleção",
+    "description": "",
+    "createdAt": 1797463686304
+  },
+  {
+    "id": "italia-2026-titular-ct6k",
+    "team": "Itália",
+    "season": "2026",
+    "model": "Titular",
+    "category": "selecoes",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/italia-2026-titular-ct6k-0-mxqrkk0x0aul.jpg",
+      "assets/produtos/italia-2026-titular-ct6k-1-mxqrkk0xueb0.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Seleção",
+    "description": "",
+    "createdAt": 1797463655932
+  },
+  {
+    "id": "alemanha-2026-titular-5c0r",
+    "team": "Alemanha",
+    "season": "2026",
+    "model": "Titular",
+    "category": "selecoes",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/alemanha-2026-titular-5c0r-0-mxqrkk0xguls.jpg",
+      "assets/produtos/alemanha-2026-titular-5c0r-1-mxqrkk0xi3pm.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "seleção",
+    "description": "",
+    "createdAt": 1797463621193
+  },
   {
     "id": "corinthians-2012-retro-f07m",
     "team": "Corinthians",
