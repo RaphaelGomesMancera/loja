@@ -1,5 +1,134 @@
-/* Exportado em 16/12/2026, 18:32:25 */
+/* Exportado em 16/12/2026, 18:49:21 */
 window.MB_PRODUCTS = [
+  {
+    "id": "corinthians-2012-retro-f07m",
+    "team": "Corinthians",
+    "season": "2012",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/corinthians-2012-retro-f07m-0-mxqnxdyxzh3o.jpg",
+      "assets/produtos/corinthians-2012-retro-f07m-1-mxqnxdyx5tpz.jpg",
+      "assets/produtos/corinthians-2012-retro-f07m-2-mxqnxdyx40vr.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797457732978
+  },
+  {
+    "id": "palmeiras-1999-retro-mjkw",
+    "team": "Palmeiras",
+    "season": "1999",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.84,
+    "images": [
+      "assets/produtos/palmeiras-1999-retro-mjkw-0-mxqnxdyxy563.jpg",
+      "assets/produtos/palmeiras-1999-retro-mjkw-1-mxqnxdyxwxho.jpg",
+      "assets/produtos/palmeiras-1999-retro-mjkw-2-mxqnxdyx2b8i.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797457583110
+  },
+  {
+    "id": "santos-2012-retro-s3ql",
+    "team": "Santos",
+    "season": "2012",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/santos-2012-retro-s3ql-0-mxqnxdyxunrm.jpg",
+      "assets/produtos/santos-2012-retro-s3ql-1-mxqnxdyxlzv5.jpg",
+      "assets/produtos/santos-2012-retro-s3ql-2-mxqnxdyxpk6g.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797457473925
+  },
+  {
+    "id": "corinthians-2012-retro-mfdg",
+    "team": "Corinthians",
+    "season": "2012",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/corinthians-2012-retro-mfdg-0-mxqnxdyxa3bn.jpg",
+      "assets/produtos/corinthians-2012-retro-mfdg-1-mxqnxdyxauzm.jpg",
+      "assets/produtos/corinthians-2012-retro-mfdg-2-mxqnxdyx4yas.jpg",
+      "assets/produtos/corinthians-2012-retro-mfdg-3-mxqnxdyxpmud.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797457332060
+  },
   {
     "id": "liverpool-1990-retro-oih2",
     "team": "Liverpool",
