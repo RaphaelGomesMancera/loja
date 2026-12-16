@@ -1,5 +1,165 @@
-/* Exportado em 16/12/2026, 15:46:31 */
+/* Exportado em 16/12/2026, 15:53:10 */
 window.MB_PRODUCTS = [
+  {
+    "id": "sport-2026-27-titular-cajh",
+    "team": "Sport",
+    "season": "2026/27",
+    "model": "Titular",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/sport-2026-27-titular-cajh-0-mxqhmqxjmu8f.jpg",
+      "assets/produtos/sport-2026-27-titular-cajh-1-mxqhmqxjn1hu.jpg",
+      "assets/produtos/sport-2026-27-titular-cajh-2-mxqhmqxjka3z.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797447147585
+  },
+  {
+    "id": "santos-2026-27-reserva-9kmq",
+    "team": "Santos",
+    "season": "2026/27",
+    "model": "Reserva",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/santos-2026-27-reserva-9kmq-0-mxqhmqxjo7iz.jpg",
+      "assets/produtos/santos-2026-27-reserva-9kmq-1-mxqhmqxjuplv.jpg",
+      "assets/produtos/santos-2026-27-reserva-9kmq-2-mxqhmqxj8n1y.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797447083642
+  },
+  {
+    "id": "internacional-2026-27-reserva-yjrl",
+    "team": "Internacional",
+    "season": "2026/27",
+    "model": "Reserva",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/internacional-2026-27-reserva-yjrl-0-mxqhmqxjlu62.jpg",
+      "assets/produtos/internacional-2026-27-reserva-yjrl-1-mxqhmqxjs7h1.jpg",
+      "assets/produtos/internacional-2026-27-reserva-yjrl-2-mxqhmqxj0lxy.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797447033121
+  },
+  {
+    "id": "flamengo-2026-27-terceira-2a9m",
+    "team": "Flamengo",
+    "season": "2026/27",
+    "model": "Terceira",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/flamengo-2026-27-terceira-2a9m-0-mxqhmqxjycad.jpg",
+      "assets/produtos/flamengo-2026-27-terceira-2a9m-1-mxqhmqxjkdbs.jpg",
+      "assets/produtos/flamengo-2026-27-terceira-2a9m-2-mxqhmqxjk6ie.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Terceira",
+    "description": "",
+    "createdAt": 1797446994855
+  },
+  {
+    "id": "gremio-2026-27-titular-dv9w",
+    "team": "Grêmio",
+    "season": "2026/27",
+    "model": "Titular",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/gremio-2026-27-titular-dv9w-0-mxqhmqxj7m8a.jpg",
+      "assets/produtos/gremio-2026-27-titular-dv9w-1-mxqhmqxjromi.jpg",
+      "assets/produtos/gremio-2026-27-titular-dv9w-2-mxqhmqxjn6da.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797446965790
+  },
   {
     "id": "gremio-2026-27-reserva-oh4z",
     "team": "Grêmio",
