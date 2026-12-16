@@ -1,4 +1,4 @@
-/* Exportado em 16/12/2026, 18:49:21 */
+/* Exportado em 16/12/2026, 18:52:09 */
 window.MB_PRODUCTS = [
   {
     "id": "corinthians-2012-retro-f07m",
@@ -45,7 +45,7 @@ window.MB_PRODUCTS = [
       "GG",
       "G1"
     ],
-    "price": 139.84,
+    "price": 139.9,
     "images": [
       "assets/produtos/palmeiras-1999-retro-mjkw-0-mxqnxdyxy563.jpg",
       "assets/produtos/palmeiras-1999-retro-mjkw-1-mxqnxdyxwxho.jpg",
