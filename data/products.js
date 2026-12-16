@@ -1,5 +1,68 @@
-/* Exportado em 16/12/2026, 09:36:08 */
+/* Exportado em 16/12/2026, 09:48:37 */
 window.MB_PRODUCTS = [
+  {
+    "id": "internacional-2026-27-titular-8hfe",
+    "team": "Internacional",
+    "season": "2026/27",
+    "model": "Titular",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/internacional-2026-27-titular-8hfe-0-mxq4luqm59bl.jpg",
+      "assets/produtos/internacional-2026-27-titular-8hfe-1-mxq4luqmsezf.jpg",
+      "assets/produtos/internacional-2026-27-titular-8hfe-2-mxq4luqmtwtl.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797425131349
+  },
+  {
+    "id": "bahia-2026-titular-fkor",
+    "team": "Bahia",
+    "season": "2026",
+    "model": "Titular",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/bahia-2026-titular-fkor-0-mxq4luqmy9nc.jpg",
+      "assets/produtos/bahia-2026-titular-fkor-1-mxq4luqmkc9k.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797425092149
+  },
   {
     "id": "cruzeiro-2026-27-treino-8r53",
     "team": "Cruzeiro",
@@ -396,8 +459,9 @@ window.MB_PRODUCTS = [
     ],
     "price": 119.9,
     "images": [
-      "assets/produtos/man-city-2025-titular-0-mxp9yvviy01e.jpg",
-      "assets/produtos/man-city-2025-titular-1-mxp9yvviel77.jpg"
+      "assets/produtos/man-city-2025-titular-0-mxq4luqmq64v.jpg",
+      "assets/produtos/man-city-2025-titular-1-mxq4luqmxy4n.jpg",
+      "assets/produtos/man-city-2025-titular-2-mxq4luqm3ag4.jpg"
     ],
     "art": {
       "c1": "#6cabdd",
@@ -490,8 +554,9 @@ window.MB_PRODUCTS = [
     ],
     "price": 119.9,
     "images": [
-      "assets/produtos/barcelona-2009-retro-0-mxp9yvvi02w9.jpg",
-      "assets/produtos/barcelona-2009-retro-1-mxp9yvvibq0x.jpg"
+      "assets/produtos/barcelona-2009-retro-0-mxq4luqmynlj.jpg",
+      "assets/produtos/barcelona-2009-retro-1-mxq4luqm2vyp.jpg",
+      "assets/produtos/barcelona-2009-retro-2-mxq4luqm8iy5.jpg"
     ],
     "art": {
       "c1": "#a50044",
@@ -648,9 +713,9 @@ window.MB_PRODUCTS = [
     ],
     "price": 109.9,
     "images": [
-      "assets/produtos/portugal-2026-titular-0-mxp9yvvixcua.jpg",
-      "assets/produtos/portugal-2026-titular-1-mxp9yvvigefk.jpg",
-      "assets/produtos/portugal-2026-titular-2-mxp9yvvidw7a.jpg"
+      "assets/produtos/portugal-2026-titular-0-mxq4luqn47n7.jpg",
+      "assets/produtos/portugal-2026-titular-1-mxq4luqn4zyp.jpg",
+      "assets/produtos/portugal-2026-titular-2-mxq4luqnnvd7.jpg"
     ],
     "art": {
       "c1": "#b3122c",
@@ -744,10 +809,10 @@ window.MB_PRODUCTS = [
     ],
     "price": 109.9,
     "images": [
-      "assets/produtos/vasco-2025-titular-0-mxp9yvvind7g.jpg",
-      "assets/produtos/vasco-2025-titular-1-mxp9yvvi4tyo.jpg",
-      "assets/produtos/vasco-2025-titular-2-mxq3ea26i079.jpg",
-      "assets/produtos/vasco-2025-titular-3-mxq3ea26ypzh.jpg"
+      "assets/produtos/vasco-2025-titular-0-mxq4luqnaejo.jpg",
+      "assets/produtos/vasco-2025-titular-1-mxq4luqn0gw3.jpg",
+      "assets/produtos/vasco-2025-titular-3-mxq3ea26ypzh.jpg",
+      "assets/produtos/vasco-2025-titular-2-mxq3ea26i079.jpg"
     ],
     "art": {
       "c1": "#111111",
@@ -808,7 +873,7 @@ window.MB_PRODUCTS = [
     ],
     "price": 109.9,
     "images": [
-      "assets/produtos/corinthians-2025-titular-0-mxq2jxk8fpp3.jpg",
+      "assets/produtos/corinthians-2025-titular-0-mxq4luqneo65.jpg",
       "assets/produtos/corinthians-2025-titular-1-mxq14nw6tqwy.jpg",
       "assets/produtos/corinthians-2025-titular-0-mxq14nw60yb5.jpg",
       "assets/produtos/corinthians-2025-titular-2-mxq14nw6p0i4.jpg"
