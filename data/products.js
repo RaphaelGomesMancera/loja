@@ -1,4 +1,4 @@
-/* Exportado em 16/12/2026, 08:10:51 */
+/* Exportado em 16/12/2026, 08:50:57 */
 window.MB_PRODUCTS = [
   {
     "id": "botafogo-2026-27-goleiro-qo5o",
@@ -264,8 +264,8 @@ window.MB_PRODUCTS = [
     ],
     "price": 139.9,
     "images": [
-      "assets/produtos/brasil-1970-retro-0-mxp9yvviriar.jpg",
-      "assets/produtos/brasil-1970-retro-1-mxp9yvvi44wm.jpg"
+      "assets/produtos/brasil-1970-retro-0-mxq2jxk87p2h.jpg",
+      "assets/produtos/brasil-1970-retro-1-mxq2jxk8x55x.jpg"
     ],
     "art": {
       "c1": "#f2cf1d",
@@ -457,8 +457,8 @@ window.MB_PRODUCTS = [
     ],
     "price": 109.9,
     "images": [
-      "assets/produtos/palmeiras-2025-titular-0-mxp9yvvili8d.jpg",
-      "assets/produtos/palmeiras-2025-titular-1-mxp9yvvi5kjy.jpg"
+      "assets/produtos/palmeiras-2025-titular-0-mxq2jxk8gau7.jpg",
+      "assets/produtos/palmeiras-2025-titular-1-mxq2jxk83uxu.jpg"
     ],
     "art": {
       "c1": "#0b6b3a",
@@ -488,8 +488,9 @@ window.MB_PRODUCTS = [
     ],
     "price": 109.9,
     "images": [
-      "assets/produtos/corinthians-2025-titular-0-mxq14nw60yb5.jpg",
+      "assets/produtos/corinthians-2025-titular-0-mxq2jxk8fpp3.jpg",
       "assets/produtos/corinthians-2025-titular-1-mxq14nw6tqwy.jpg",
+      "assets/produtos/corinthians-2025-titular-0-mxq14nw60yb5.jpg",
       "assets/produtos/corinthians-2025-titular-2-mxq14nw6p0i4.jpg"
     ],
     "art": {
@@ -520,9 +521,9 @@ window.MB_PRODUCTS = [
     ],
     "price": 109.9,
     "images": [
-      "assets/produtos/corinthians-2026-2027-reserva-7hlu-0-mxp9yvvimo16.jpg",
-      "assets/produtos/corinthians-2026-2027-reserva-7hlu-1-mxp9yvviuw3n.jpg",
-      "assets/produtos/corinthians-2026-2027-reserva-7hlu-2-mxp9yvvi9rc1.jpg"
+      "assets/produtos/corinthians-2026-2027-reserva-7hlu-0-mxq2jxk8mptz.jpg",
+      "assets/produtos/corinthians-2026-2027-reserva-7hlu-1-mxq2jxk99091.jpg",
+      "assets/produtos/corinthians-2026-2027-reserva-7hlu-2-mxq2jxk9ndhb.jpg"
     ],
     "art": {
       "c1": "#2a2b30",
@@ -616,9 +617,9 @@ window.MB_PRODUCTS = [
     ],
     "price": 109.9,
     "images": [
-      "assets/produtos/sao-paulo-2026-2027-reserva-hqyd-0-mxp9yvviqmbs.jpg",
-      "assets/produtos/sao-paulo-2026-2027-reserva-hqyd-1-mxp9yvvilwho.jpg",
-      "assets/produtos/sao-paulo-2026-2027-reserva-hqyd-2-mxp9yvvicbdu.jpg"
+      "assets/produtos/sao-paulo-2026-2027-reserva-hqyd-0-mxq2jxk9r7r6.jpg",
+      "assets/produtos/sao-paulo-2026-2027-reserva-hqyd-1-mxq2jxk9toej.jpg",
+      "assets/produtos/sao-paulo-2026-2027-reserva-hqyd-2-mxq2jxk9skjs.jpg"
     ],
     "art": {
       "c1": "#2a2b30",
