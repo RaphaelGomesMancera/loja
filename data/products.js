@@ -1,5 +1,136 @@
-/* Exportado em 16/12/2026, 18:24:46 */
+/* Exportado em 16/12/2026, 18:29:39 */
 window.MB_PRODUCTS = [
+  {
+    "id": "liverpool-1990-retro-oih2",
+    "team": "Liverpool",
+    "season": "1990",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/liverpool-1990-retro-oih2-0-mxqn7xysyq2y.jpg",
+      "assets/produtos/liverpool-1990-retro-oih2-1-mxqn7xyspgvb.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797456546025
+  },
+  {
+    "id": "franca-1998-retro-vm3l",
+    "team": "França",
+    "season": "1998",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/franca-1998-retro-vm3l-0-mxqn7xysoaub.jpg",
+      "assets/produtos/franca-1998-retro-vm3l-1-mxqn7xysph1k.jpg",
+      "assets/produtos/franca-1998-retro-vm3l-2-mxqn7xysg38r.jpg",
+      "assets/produtos/franca-1998-retro-vm3l-3-mxqn7xyslxnf.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797456519345
+  },
+  {
+    "id": "franca-1998-retro-ozao",
+    "team": "França",
+    "season": "1998",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/franca-1998-retro-ozao-0-mxqn7xysl3zr.jpg",
+      "assets/produtos/franca-1998-retro-ozao-1-mxqn7xysp1wt.jpg",
+      "assets/produtos/franca-1998-retro-ozao-2-mxqn7xysx2rb.jpg",
+      "assets/produtos/franca-1998-retro-ozao-3-mxqn7xys8ubk.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Final Copa do Mundo",
+    "description": "",
+    "createdAt": 1797456480088
+  },
+  {
+    "id": "flamengo-1993-retro-oy7m",
+    "team": "Flamengo",
+    "season": "1993",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/flamengo-1993-retro-oy7m-0-mxqn7xysk4w0.jpg",
+      "assets/produtos/flamengo-1993-retro-oy7m-1-mxqn7xys23du.jpg",
+      "assets/produtos/flamengo-1993-retro-oy7m-2-mxqn7xysbbl7.jpg",
+      "assets/produtos/flamengo-1993-retro-oy7m-3-mxqn7xysj3xt.jpg",
+      "assets/produtos/flamengo-1993-retro-oy7m-4-mxqn7xys5kgk.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797456411977
+  },
   {
     "id": "arsenal-2014-15-retro-z35b",
     "team": "Arsenal",
@@ -437,6 +568,7 @@ window.MB_PRODUCTS = [
     "price": 139.9,
     "images": [
       "assets/produtos/lazio-1998-retro-anvg-0-mxqmplkqqvyy.jpg",
+      "assets/produtos/lazio-1998-retro-anvg-1-mxqn7xysvts1.jpg",
       "assets/produtos/lazio-1998-retro-anvg-1-mxqmplkqiv8d.jpg",
       "assets/produtos/lazio-1998-retro-anvg-2-mxqmplkqcdq1.jpg",
       "assets/produtos/lazio-1998-retro-anvg-3-mxqmplkqnpxq.jpg"
