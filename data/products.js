@@ -1,4 +1,4 @@
-/* Exportado em 16/12/2026, 08:50:57 */
+/* Exportado em 16/12/2026, 08:57:24 */
 window.MB_PRODUCTS = [
   {
     "id": "botafogo-2026-27-goleiro-qo5o",
@@ -140,8 +140,9 @@ window.MB_PRODUCTS = [
     ],
     "price": 119.9,
     "images": [
-      "assets/produtos/real-madrid-2025-titular-0-mxp9yvvi7xsk.jpg",
-      "assets/produtos/real-madrid-2025-titular-1-mxp9yvviw13x.jpg"
+      "assets/produtos/real-madrid-2025-titular-0-mxq2s2bzfiev.jpg",
+      "assets/produtos/real-madrid-2025-titular-1-mxq2s2bzxjvu.jpg",
+      "assets/produtos/real-madrid-2025-titular-2-mxq2s2bzbsbe.jpg"
     ],
     "art": {
       "c1": "#f5f5f5",
@@ -233,8 +234,9 @@ window.MB_PRODUCTS = [
     ],
     "price": 109.9,
     "images": [
-      "assets/produtos/flamengo-1981-retro-0-mxp9yvvic826.jpg",
-      "assets/produtos/flamengo-1981-retro-1-mxp9yvvivj4c.jpg"
+      "assets/produtos/flamengo-1981-retro-0-mxq2s2bzwn4f.jpg",
+      "assets/produtos/flamengo-1981-retro-1-mxq2s2bzwrlm.jpg",
+      "assets/produtos/flamengo-1981-retro-2-mxq2s2bz6fya.jpg"
     ],
     "art": {
       "c1": "#c8102e",
@@ -359,8 +361,8 @@ window.MB_PRODUCTS = [
     ],
     "price": 109.9,
     "images": [
-      "assets/produtos/argentina-2026-titular-0-mxp9yvvimuuy.jpg",
-      "assets/produtos/argentina-2026-titular-1-mxp9yvvip3lo.jpg",
+      "assets/produtos/argentina-2026-titular-0-mxq2s2bzj4r4.jpg",
+      "assets/produtos/argentina-2026-titular-1-mxq2s2bz6f1o.jpg",
       "assets/produtos/argentina-2026-titular-2-mxp9yvvi6inp.jpg"
     ],
     "art": {
@@ -553,9 +555,10 @@ window.MB_PRODUCTS = [
     ],
     "price": 109.9,
     "images": [
-      "assets/produtos/flamengo-2025-titular-0-mxp9yvvi3xkm.jpg",
-      "assets/produtos/flamengo-2025-titular-1-mxp9yvviaib5.jpg",
-      "assets/produtos/flamengo-2025-titular-2-mxp9yvvi5ujw.jpg"
+      "assets/produtos/flamengo-2025-titular-0-mxq2s2bz8yqy.jpg",
+      "assets/produtos/flamengo-2025-titular-1-mxq2s2bzoshz.jpg",
+      "assets/produtos/flamengo-2025-titular-2-mxq2s2bzcscz.jpg",
+      "assets/produtos/flamengo-2025-titular-3-mxq2s2bzxb35.jpg"
     ],
     "art": {
       "c1": "#c8102e",
@@ -585,9 +588,9 @@ window.MB_PRODUCTS = [
     ],
     "price": 109.9,
     "images": [
-      "assets/produtos/brasil-2026-titular-pb50-0-mxp9yvvi2yx2.jpg",
-      "assets/produtos/brasil-2026-titular-pb50-1-mxp9yvvi6y8j.jpg",
-      "assets/produtos/brasil-2026-titular-pb50-2-mxp9yvvid824.jpg"
+      "assets/produtos/brasil-2026-titular-pb50-0-mxq2s2bz307s.jpg",
+      "assets/produtos/brasil-2026-titular-pb50-1-mxq2s2bzvw0f.jpg",
+      "assets/produtos/brasil-2026-titular-pb50-2-mxq2s2bzqn1t.jpg"
     ],
     "art": {
       "c1": "#2a2b30",
