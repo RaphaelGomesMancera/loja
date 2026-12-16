@@ -1,4 +1,4 @@
-/* Exportado em 15/12/2026, 22:30:28 */
+/* Exportado em 16/12/2026, 08:10:51 */
 window.MB_PRODUCTS = [
   {
     "id": "botafogo-2026-27-goleiro-qo5o",
@@ -488,9 +488,9 @@ window.MB_PRODUCTS = [
     ],
     "price": 109.9,
     "images": [
-      "assets/produtos/corinthians-2025-titular-0-mxp9yvvipkp4.jpg",
-      "assets/produtos/corinthians-2025-titular-1-mxp9yvvimj05.jpg",
-      "assets/produtos/corinthians-2025-titular-2-mxp9yvvipynp.jpg"
+      "assets/produtos/corinthians-2025-titular-0-mxq14nw60yb5.jpg",
+      "assets/produtos/corinthians-2025-titular-1-mxq14nw6tqwy.jpg",
+      "assets/produtos/corinthians-2025-titular-2-mxq14nw6p0i4.jpg"
     ],
     "art": {
       "c1": "#f5f5f5",
