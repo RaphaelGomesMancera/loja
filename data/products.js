@@ -1,5 +1,196 @@
-/* Exportado em 16/12/2026, 18:15:59 */
+/* Exportado em 16/12/2026, 18:24:46 */
 window.MB_PRODUCTS = [
+  {
+    "id": "arsenal-2014-15-retro-z35b",
+    "team": "Arsenal",
+    "season": "2014/15",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/arsenal-2014-15-retro-z35b-0-mxqn1kd956y5.jpg",
+      "assets/produtos/arsenal-2014-15-retro-z35b-1-mxqn1kd9moz3.jpg",
+      "assets/produtos/arsenal-2014-15-retro-z35b-2-mxqn1kd9wtt3.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797456241669
+  },
+  {
+    "id": "milan-2012-13-retro-nhiy",
+    "team": "Milan",
+    "season": "2012/13",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/milan-2012-13-retro-nhiy-0-mxqn1kd9ty0l.jpg",
+      "assets/produtos/milan-2012-13-retro-nhiy-1-mxqn1kd94cwx.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797456197805
+  },
+  {
+    "id": "milan-2006-07-retro-f33u",
+    "team": "Milan",
+    "season": "2006/07",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/milan-2006-07-retro-f33u-0-mxqn1kd93r60.jpg",
+      "assets/produtos/milan-2006-07-retro-f33u-1-mxqn1kd9x4ag.jpg",
+      "assets/produtos/milan-2006-07-retro-f33u-2-mxqn1kd97216.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797456145740
+  },
+  {
+    "id": "liverpool-2007-retro-2ygg",
+    "team": "Liverpool",
+    "season": "2007",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/liverpool-2007-retro-2ygg-0-mxqn1kd9qda1.jpg",
+      "assets/produtos/liverpool-2007-retro-2ygg-1-mxqn1kd912nk.jpg",
+      "assets/produtos/liverpool-2007-retro-2ygg-2-mxqn1kd97796.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "final Champions",
+    "description": "",
+    "createdAt": 1797456054318
+  },
+  {
+    "id": "manchester-united-2003-04-retro-jvx8",
+    "team": "Manchester United",
+    "season": "2003/04",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/manchester-united-2003-04-retro-jvx8-0-mxqn1kdava5u.jpg",
+      "assets/produtos/manchester-united-2003-04-retro-jvx8-1-mxqn1kdaxa3j.jpg",
+      "assets/produtos/manchester-united-2003-04-retro-jvx8-2-mxqn1kdad423.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797455999987
+  },
+  {
+    "id": "manchester-united-1998-99-retro-bq1v",
+    "team": "Manchester United",
+    "season": "1998/99",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/manchester-united-1998-99-retro-bq1v-0-mxqn1kdax807.jpg",
+      "assets/produtos/manchester-united-1998-99-retro-bq1v-1-mxqn1kdaahjj.jpg",
+      "assets/produtos/manchester-united-1998-99-retro-bq1v-2-mxqn1kda2esg.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797455944706
+  },
   {
     "id": "milan-2007-retro-dl58",
     "team": "Milan",
