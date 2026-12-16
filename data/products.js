@@ -1,5 +1,100 @@
-/* Exportado em 16/12/2026, 16:50:40 */
+/* Exportado em 16/12/2026, 16:54:55 */
 window.MB_PRODUCTS = [
+  {
+    "id": "chelsea-2026-27-terceira-ddkn",
+    "team": "Chelsea",
+    "season": "2026/27",
+    "model": "Terceira",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 119.9,
+    "images": [
+      "assets/produtos/chelsea-2026-27-terceira-ddkn-0-mxqjuek7brjh.jpg",
+      "assets/produtos/chelsea-2026-27-terceira-ddkn-1-mxqjuek7e3gz.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Terceira",
+    "description": "",
+    "createdAt": 1797450857084
+  },
+  {
+    "id": "chelsea-2026-27-titular-119j",
+    "team": "Chelsea",
+    "season": "2026/27",
+    "model": "Titular",
+    "category": "europeias",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 119.9,
+    "images": [
+      "assets/produtos/chelsea-2026-27-titular-119j-0-mxqjuek78ilz.jpg",
+      "assets/produtos/chelsea-2026-27-titular-119j-1-mxqjuek7cwi7.jpg",
+      "assets/produtos/chelsea-2026-27-titular-119j-2-mxqjuek7dcfn.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797450825326
+  },
+  {
+    "id": "benfica-2026-27-titular-87gh",
+    "team": "Benfica",
+    "season": "2026/27",
+    "model": "Titular",
+    "category": "europeias",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 119.9,
+    "images": [
+      "assets/produtos/benfica-2026-27-titular-87gh-0-mxqjuek7ezvr.jpg",
+      "assets/produtos/benfica-2026-27-titular-87gh-1-mxqjuek76dma.jpg",
+      "assets/produtos/benfica-2026-27-titular-87gh-2-mxqjuek71ss9.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797450793176
+  },
   {
     "id": "arsenal-2026-27-titular-wfvq",
     "team": "Arsenal",
@@ -16,7 +111,8 @@ window.MB_PRODUCTS = [
     "price": 119.9,
     "images": [
       "assets/produtos/arsenal-2026-27-titular-wfvq-0-mxqjoto7json.jpg",
-      "assets/produtos/arsenal-2026-27-titular-wfvq-1-mxqjoto73ojh.jpg"
+      "assets/produtos/arsenal-2026-27-titular-wfvq-1-mxqjoto73ojh.jpg",
+      "assets/produtos/arsenal-2026-27-titular-wfvq-2-mxqjuek7tny3.jpg"
     ],
     "art": {
       "c1": "#2a2b30",
