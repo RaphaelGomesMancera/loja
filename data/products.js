@@ -1,5 +1,37 @@
-/* Exportado em 16/12/2026, 09:48:37 */
+/* Exportado em 16/12/2026, 14:25:21 */
 window.MB_PRODUCTS = [
+  {
+    "id": "juventus-2004-05-retro-n6st",
+    "team": "Juventus",
+    "season": "2004/05",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/juventus-2004-05-retro-n6st-0-mxqei99zioew.jpg",
+      "assets/produtos/juventus-2004-05-retro-n6st-1-mxqei99zlkzv.jpg",
+      "assets/produtos/juventus-2004-05-retro-n6st-2-mxqei9a0jz4k.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797441645619
+  },
   {
     "id": "internacional-2026-27-titular-8hfe",
     "team": "Internacional",
