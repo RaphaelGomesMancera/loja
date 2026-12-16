@@ -1,5 +1,167 @@
-/* Exportado em 16/12/2026, 16:54:55 */
+/* Exportado em 16/12/2026, 17:51:04 */
 window.MB_PRODUCTS = [
+  {
+    "id": "corinthians-2010-retro-47ql",
+    "team": "Corinthians",
+    "season": "2010",
+    "model": "Retrô",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/corinthians-2010-retro-47ql-0-mxqluafjtpi1.jpg",
+      "assets/produtos/corinthians-2010-retro-47ql-1-mxqluafjvagd.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "centenário",
+    "description": "",
+    "createdAt": 1797454225348
+  },
+  {
+    "id": "inter-de-milao-1993-94-retro-o1qs",
+    "team": "Inter de Milão",
+    "season": "1993/94",
+    "model": "Retrô",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/inter-de-milao-1993-94-retro-o1qs-0-mxqluafjedur.jpg",
+      "assets/produtos/inter-de-milao-1993-94-retro-o1qs-1-mxqluafjg78x.jpg",
+      "assets/produtos/inter-de-milao-1993-94-retro-o1qs-2-mxqluafjzvo6.jpg",
+      "assets/produtos/inter-de-milao-1993-94-retro-o1qs-3-mxqluafj9ngk.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797453991690
+  },
+  {
+    "id": "gremio-1999-2000-retro-kb4b",
+    "team": "Grêmio",
+    "season": "1999/2000",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/gremio-1999-2000-retro-kb4b-0-mxqluafjmmsq.jpg",
+      "assets/produtos/gremio-1999-2000-retro-kb4b-1-mxqluafjzybc.jpg",
+      "assets/produtos/gremio-1999-2000-retro-kb4b-2-mxqluafjd3v8.jpg",
+      "assets/produtos/gremio-1999-2000-retro-kb4b-3-mxqluafjzoje.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797453586367
+  },
+  {
+    "id": "chelsea-2012-retro-vbzw",
+    "team": "Chelsea",
+    "season": "2012",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/chelsea-2012-retro-vbzw-0-mxqluafjnn4f.jpg",
+      "assets/produtos/chelsea-2012-retro-vbzw-1-mxqluafjlrfm.jpg",
+      "assets/produtos/chelsea-2012-retro-vbzw-2-mxqluafjlp7f.jpg",
+      "assets/produtos/chelsea-2012-retro-vbzw-3-mxqluafj7kxj.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Final Champions League",
+    "description": "",
+    "createdAt": 1797453455832
+  },
+  {
+    "id": "manchester-city-2013-14-retro-6wxi",
+    "team": "Manchester City",
+    "season": "2013/14",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/manchester-city-2013-14-retro-6wxi-0-mxqluafj84hl.jpg",
+      "assets/produtos/manchester-city-2013-14-retro-6wxi-1-mxqluafj3wxa.jpg",
+      "assets/produtos/manchester-city-2013-14-retro-6wxi-2-mxqluafjav73.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797453354479
+  },
   {
     "id": "chelsea-2026-27-terceira-ddkn",
     "team": "Chelsea",
@@ -225,7 +387,7 @@ window.MB_PRODUCTS = [
     "id": "franca-1994-titular-uit6",
     "team": "França",
     "season": "1994",
-    "model": "Titular",
+    "model": "Retrô",
     "category": "retros",
     "sizes": [
       "P",
