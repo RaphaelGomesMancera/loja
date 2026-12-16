@@ -1,5 +1,165 @@
-/* Exportado em 16/12/2026, 15:33:54 */
+/* Exportado em 16/12/2026, 15:46:31 */
 window.MB_PRODUCTS = [
+  {
+    "id": "gremio-2026-27-reserva-oh4z",
+    "team": "Grêmio",
+    "season": "2026/27",
+    "model": "Reserva",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/gremio-2026-27-reserva-oh4z-0-mxqhe7ixjkb9.jpg",
+      "assets/produtos/gremio-2026-27-reserva-oh4z-1-mxqhe7ixn3rf.jpg",
+      "assets/produtos/gremio-2026-27-reserva-oh4z-2-mxqhe7ixq562.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797446752803
+  },
+  {
+    "id": "fluminense-2026-27-reserva-84fn",
+    "team": "Fluminense",
+    "season": "2026/27",
+    "model": "Reserva",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/fluminense-2026-27-reserva-84fn-0-mxqhe7ixz4xb.jpg",
+      "assets/produtos/fluminense-2026-27-reserva-84fn-1-mxqhe7ix9gqt.jpg",
+      "assets/produtos/fluminense-2026-27-reserva-84fn-2-mxqhe7ixz06p.jpg",
+      "assets/produtos/fluminense-2026-27-reserva-84fn-3-mxqhe7ix9v7i.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797446711015
+  },
+  {
+    "id": "flamengo-2026-27-reserva-mpbc",
+    "team": "Flamengo",
+    "season": "2026/27",
+    "model": "Reserva",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/flamengo-2026-27-reserva-mpbc-0-mxqhe7ix25v9.jpg",
+      "assets/produtos/flamengo-2026-27-reserva-mpbc-1-mxqhe7ix53o1.jpg",
+      "assets/produtos/flamengo-2026-27-reserva-mpbc-2-mxqhe7ixpbvw.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797446641844
+  },
+  {
+    "id": "botafogo-2025-26-edicao-especial-fyli",
+    "team": "Botafogo",
+    "season": "2025/26",
+    "model": "Edição especial",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/botafogo-2025-26-edicao-especial-fyli-0-mxqhe7ixgs8o.jpg",
+      "assets/produtos/botafogo-2025-26-edicao-especial-fyli-1-mxqhe7ixmrfb.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "AURA 90",
+    "description": "",
+    "createdAt": 1797446606245
+  },
+  {
+    "id": "cruzeiro-2026-27-edicao-especial-i5dp",
+    "team": "Cruzeiro",
+    "season": "2026/27",
+    "model": "Edição especial",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/cruzeiro-2026-27-edicao-especial-i5dp-0-mxqhe7ix0r3p.jpg",
+      "assets/produtos/cruzeiro-2026-27-edicao-especial-i5dp-1-mxqhe7ixzf61.jpg",
+      "assets/produtos/cruzeiro-2026-27-edicao-especial-i5dp-2-mxqhe7ixhmg7.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Edição especial",
+    "description": "",
+    "createdAt": 1797446434256
+  },
   {
     "id": "palmeiras-2026-27-terceira-51sd",
     "team": "Palmeiras",
