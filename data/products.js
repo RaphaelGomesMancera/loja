@@ -1,5 +1,132 @@
-/* Exportado em 16/12/2026, 15:59:15 */
+/* Exportado em 16/12/2026, 16:40:43 */
 window.MB_PRODUCTS = [
+  {
+    "id": "flamengo-2026-27-treino-qd1c",
+    "team": "Flamengo",
+    "season": "2026/27",
+    "model": "Treino",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/flamengo-2026-27-treino-qd1c-0-mxqjc0sejtjs.jpg",
+      "assets/produtos/flamengo-2026-27-treino-qd1c-1-mxqjc0sepkz4.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Treino",
+    "description": "",
+    "createdAt": 1797450003161
+  },
+  {
+    "id": "flamengo-2026-27-treino-19q2",
+    "team": "Flamengo",
+    "season": "2026/27",
+    "model": "Treino",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/flamengo-2026-27-treino-19q2-0-mxqjc0semjkx.jpg",
+      "assets/produtos/flamengo-2026-27-treino-19q2-1-mxqjc0seluq9.jpg",
+      "assets/produtos/flamengo-2026-27-treino-19q2-2-mxqjc0se3636.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Regata Treino",
+    "description": "",
+    "createdAt": 1797449972315
+  },
+  {
+    "id": "internacional-2026-27-edicao-especial-9q0v",
+    "team": "Internacional",
+    "season": "2026/27",
+    "model": "Edição especial",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/internacional-2026-27-edicao-especial-9q0v-0-mxqjc0se6mhz.jpg",
+      "assets/produtos/internacional-2026-27-edicao-especial-9q0v-1-mxqjc0seq7fm.jpg",
+      "assets/produtos/internacional-2026-27-edicao-especial-9q0v-2-mxqjc0sezrdg.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "edição especial",
+    "description": "",
+    "createdAt": 1797449908722
+  },
+  {
+    "id": "fluminense-2026-27-terceira-j18d",
+    "team": "Fluminense",
+    "season": "2026/27",
+    "model": "Terceira",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/fluminense-2026-27-terceira-j18d-0-mxqjc0se6ivu.jpg",
+      "assets/produtos/fluminense-2026-27-terceira-j18d-1-mxqjc0senngy.jpg",
+      "assets/produtos/fluminense-2026-27-terceira-j18d-2-mxqjc0se3jbu.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Terceira",
+    "description": "",
+    "createdAt": 1797449790874
+  },
   {
     "id": "fluminense-2026-27-treino-2rc2",
     "team": "Fluminense",
@@ -47,9 +174,10 @@ window.MB_PRODUCTS = [
     ],
     "price": 109.9,
     "images": [
-      "assets/produtos/flamengo-2026-27-treino-d4ws-0-mxqhuku4p542.jpg",
+      "assets/produtos/flamengo-2026-27-treino-d4ws-0-mxqjc0se8ej9.jpg",
       "assets/produtos/flamengo-2026-27-treino-d4ws-1-mxqhuku49czo.jpg",
-      "assets/produtos/flamengo-2026-27-treino-d4ws-2-mxqhuku44v10.jpg"
+      "assets/produtos/flamengo-2026-27-treino-d4ws-2-mxqhuku44v10.jpg",
+      "assets/produtos/flamengo-2026-27-treino-d4ws-0-mxqhuku4p542.jpg"
     ],
     "art": {
       "c1": "#2a2b30",
