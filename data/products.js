@@ -1,5 +1,101 @@
-/* Exportado em 16/12/2026, 09:14:45 */
+/* Exportado em 16/12/2026, 09:26:51 */
 window.MB_PRODUCTS = [
+  {
+    "id": "botafogo-2026-27-reserva-jdh2",
+    "team": "Botafogo",
+    "season": "2026/27",
+    "model": "Reserva",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/botafogo-2026-27-reserva-jdh2-0-mxq3twskp4wk.jpg",
+      "assets/produtos/botafogo-2026-27-reserva-jdh2-1-mxq3twslvfwq.jpg",
+      "assets/produtos/botafogo-2026-27-reserva-jdh2-2-mxq3twsl4mjj.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797423962191
+  },
+  {
+    "id": "botafogo-2026-27-titular-qv7w",
+    "team": "Botafogo",
+    "season": "2026/27",
+    "model": "Titular",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/botafogo-2026-27-titular-qv7w-0-mxq3twsldsfm.jpg",
+      "assets/produtos/botafogo-2026-27-titular-qv7w-1-mxq3twslszdc.jpg",
+      "assets/produtos/botafogo-2026-27-titular-qv7w-2-mxq3twslvds7.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797423941068
+  },
+  {
+    "id": "cruzeiro-2026-27-treino-09tb",
+    "team": "Cruzeiro",
+    "season": "2026/27",
+    "model": "Treino",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/cruzeiro-2026-27-treino-09tb-0-mxq3twsltuut.jpg",
+      "assets/produtos/cruzeiro-2026-27-treino-09tb-1-mxq3twslmr4m.jpg",
+      "assets/produtos/cruzeiro-2026-27-treino-09tb-2-mxq3twsllcff.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Treino",
+    "description": "",
+    "createdAt": 1797423659747
+  },
   {
     "id": "cruzeiro-2026-27-reserva-id23",
     "team": "Cruzeiro",
@@ -111,8 +207,9 @@ window.MB_PRODUCTS = [
     ],
     "price": 119.9,
     "images": [
-      "assets/produtos/liverpool-2025-titular-0-mxp9yvviqxio.jpg",
-      "assets/produtos/liverpool-2025-titular-1-mxp9yvvikvl9.jpg"
+      "assets/produtos/liverpool-2025-titular-0-mxq3twslx77t.jpg",
+      "assets/produtos/liverpool-2025-titular-1-mxq3twsl484r.jpg",
+      "assets/produtos/liverpool-2025-titular-2-mxq3twslu2fj.jpg"
     ],
     "art": {
       "c1": "#c8102e",
@@ -267,8 +364,9 @@ window.MB_PRODUCTS = [
     ],
     "price": 119.9,
     "images": [
-      "assets/produtos/manchester-united-2026-27-reserva-wdui-0-mxp9yvviue55.jpg",
-      "assets/produtos/manchester-united-2026-27-reserva-wdui-1-mxp9yvvibcdn.jpg"
+      "assets/produtos/manchester-united-2026-27-reserva-wdui-0-mxq3twslj4f0.jpg",
+      "assets/produtos/manchester-united-2026-27-reserva-wdui-1-mxq3twslhvtm.jpg",
+      "assets/produtos/manchester-united-2026-27-reserva-wdui-2-mxq3twslo6il.jpg"
     ],
     "art": {
       "c1": "#2a2b30",
