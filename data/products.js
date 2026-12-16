@@ -1,5 +1,69 @@
-/* Exportado em 16/12/2026, 08:57:24 */
+/* Exportado em 16/12/2026, 09:14:45 */
 window.MB_PRODUCTS = [
+  {
+    "id": "cruzeiro-2026-27-reserva-id23",
+    "team": "Cruzeiro",
+    "season": "2026/27",
+    "model": "Reserva",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/cruzeiro-2026-27-reserva-id23-0-mxq3ea25e3ez.jpg",
+      "assets/produtos/cruzeiro-2026-27-reserva-id23-1-mxq3ea259aea.jpg",
+      "assets/produtos/cruzeiro-2026-27-reserva-id23-2-mxq3ea255l25.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797423248403
+  },
+  {
+    "id": "cruxeiro-2026-27-titular-0m39",
+    "team": "Cruzeiro",
+    "season": "2026/27",
+    "model": "Titular",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/cruxeiro-2026-27-titular-0m39-0-mxq3ea251k7w.jpg",
+      "assets/produtos/cruxeiro-2026-27-titular-0m39-1-mxq3ea25iky2.jpg",
+      "assets/produtos/cruxeiro-2026-27-titular-0m39-2-mxq3ea2549gq.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797423000651
+  },
   {
     "id": "botafogo-2026-27-goleiro-qo5o",
     "team": "Botafogo",
@@ -109,8 +173,8 @@ window.MB_PRODUCTS = [
     ],
     "price": 119.9,
     "images": [
-      "assets/produtos/barcelona-2025-titular-0-mxp9yvvipvc7.jpg",
-      "assets/produtos/barcelona-2025-titular-1-mxp9yvvih1og.jpg"
+      "assets/produtos/barcelona-2025-titular-0-mxq3ea2564ml.jpg",
+      "assets/produtos/barcelona-2025-titular-1-mxq3ea26sb0k.jpg"
     ],
     "art": {
       "c1": "#a50044",
@@ -393,10 +457,9 @@ window.MB_PRODUCTS = [
     ],
     "price": 169.9,
     "images": [
-      "assets/produtos/santos-2025-titular-0-mxp9yvvivjmx.jpg",
+      "assets/produtos/santos-2025-titular-0-mxq3ea26mznc.jpg",
       "assets/produtos/santos-2025-titular-1-mxp9yvvir8ds.jpg",
-      "assets/produtos/santos-2025-titular-2-mxp9yvviy82q.jpg",
-      "assets/produtos/santos-2025-titular-3-mxp9yvvil2y4.jpg"
+      "assets/produtos/santos-2025-titular-2-mxq3ea260qhu.jpg"
     ],
     "art": {
       "c1": "#f5f5f5",
@@ -428,8 +491,8 @@ window.MB_PRODUCTS = [
     "images": [
       "assets/produtos/vasco-2025-titular-0-mxp9yvvind7g.jpg",
       "assets/produtos/vasco-2025-titular-1-mxp9yvvi4tyo.jpg",
-      "assets/produtos/vasco-2025-titular-2-mxp9yvvidgwn.jpg",
-      "assets/produtos/vasco-2025-titular-3-mxp9yvvi2dk5.jpg"
+      "assets/produtos/vasco-2025-titular-2-mxq3ea26i079.jpg",
+      "assets/produtos/vasco-2025-titular-3-mxq3ea26ypzh.jpg"
     ],
     "art": {
       "c1": "#111111",
@@ -652,10 +715,10 @@ window.MB_PRODUCTS = [
     ],
     "price": 109.9,
     "images": [
-      "assets/produtos/sao-paulo-2025-titular-0-mxp9yvviy8g3.jpg",
-      "assets/produtos/sao-paulo-2025-titular-1-mxp9yvvi86eb.jpg",
-      "assets/produtos/sao-paulo-2025-titular-2-mxp9yvviczvk.jpg",
-      "assets/produtos/sao-paulo-2025-titular-3-mxp9yvviwurs.jpg"
+      "assets/produtos/sao-paulo-2025-titular-0-mxq3ea26djbt.jpg",
+      "assets/produtos/sao-paulo-2025-titular-1-mxq3ea26fenl.jpg",
+      "assets/produtos/sao-paulo-2025-titular-2-mxq3ea263043.jpg",
+      "assets/produtos/sao-paulo-2025-titular-3-mxq3ea26iwzi.jpg"
     ],
     "art": {
       "c1": "#f5f5f5",
