@@ -1,5 +1,161 @@
-/* Exportado em 16/12/2026, 16:40:43 */
+/* Exportado em 16/12/2026, 16:50:40 */
 window.MB_PRODUCTS = [
+  {
+    "id": "arsenal-2026-27-titular-wfvq",
+    "team": "Arsenal",
+    "season": "2026/27",
+    "model": "Titular",
+    "category": "europeias",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 119.9,
+    "images": [
+      "assets/produtos/arsenal-2026-27-titular-wfvq-0-mxqjoto7json.jpg",
+      "assets/produtos/arsenal-2026-27-titular-wfvq-1-mxqjoto73ojh.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797450599620
+  },
+  {
+    "id": "bayern-munchen-2026-27-titular-v6nx",
+    "team": "Bayern Munchen",
+    "season": "2026/27",
+    "model": "Titular",
+    "category": "europeias",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 119.9,
+    "images": [
+      "assets/produtos/bayern-munchen-2026-27-titular-v6nx-0-mxqjoto72ln7.jpg",
+      "assets/produtos/bayern-munchen-2026-27-titular-v6nx-1-mxqjoto7l6eh.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797450516194
+  },
+  {
+    "id": "aston-villa-2026-27-titular-vfja",
+    "team": "Aston Villa",
+    "season": "2026/27",
+    "model": "Titular",
+    "category": "europeias",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 119.9,
+    "images": [
+      "assets/produtos/aston-villa-2026-27-titular-vfja-0-mxqjoto7wcrp.jpg",
+      "assets/produtos/aston-villa-2026-27-titular-vfja-1-mxqjoto7npdi.jpg",
+      "assets/produtos/aston-villa-2026-27-titular-vfja-2-mxqjoto7jnqq.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797450463232
+  },
+  {
+    "id": "borussia-dortmund-2026-27-titular-9xzi",
+    "team": "Borussia Dortmund",
+    "season": "2026/27",
+    "model": "Titular",
+    "category": "europeias",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 119.9,
+    "images": [
+      "assets/produtos/borussia-dortmund-2026-27-titular-9xzi-0-mxqjoto73j9a.jpg",
+      "assets/produtos/borussia-dortmund-2026-27-titular-9xzi-1-mxqjoto7ez01.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797450365457
+  },
+  {
+    "id": "franca-1994-titular-uit6",
+    "team": "França",
+    "season": "1994",
+    "model": "Titular",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/franca-1994-titular-uit6-0-mxqjoto727dl.jpg",
+      "assets/produtos/franca-1994-titular-uit6-1-mxqjoto7317a.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797450246041
+  },
   {
     "id": "flamengo-2026-27-treino-qd1c",
     "team": "Flamengo",
