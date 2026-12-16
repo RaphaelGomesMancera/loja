@@ -1,5 +1,165 @@
-/* Exportado em 16/12/2026, 15:53:10 */
+/* Exportado em 16/12/2026, 15:59:15 */
 window.MB_PRODUCTS = [
+  {
+    "id": "fluminense-2026-27-treino-2rc2",
+    "team": "Fluminense",
+    "season": "2026/27",
+    "model": "Treino",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/fluminense-2026-27-treino-2rc2-0-mxqhuku4wlcd.jpg",
+      "assets/produtos/fluminense-2026-27-treino-2rc2-1-mxqhuku4c60p.jpg",
+      "assets/produtos/fluminense-2026-27-treino-2rc2-2-mxqhuku4gzd0.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Treino",
+    "description": "",
+    "createdAt": 1797447523002
+  },
+  {
+    "id": "flamengo-2026-27-treino-d4ws",
+    "team": "Flamengo",
+    "season": "2026/27",
+    "model": "Treino",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/flamengo-2026-27-treino-d4ws-0-mxqhuku4p542.jpg",
+      "assets/produtos/flamengo-2026-27-treino-d4ws-1-mxqhuku49czo.jpg",
+      "assets/produtos/flamengo-2026-27-treino-d4ws-2-mxqhuku44v10.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Regata Treino",
+    "description": "",
+    "createdAt": 1797447468365
+  },
+  {
+    "id": "corinthians-2026-27-treino-u26e",
+    "team": "Corinthians",
+    "season": "2026/27",
+    "model": "Treino",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/corinthians-2026-27-treino-u26e-0-mxqhuku4r3kx.jpg",
+      "assets/produtos/corinthians-2026-27-treino-u26e-1-mxqhuku445jj.jpg",
+      "assets/produtos/corinthians-2026-27-treino-u26e-2-mxqhuku4iyyg.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Treino",
+    "description": "",
+    "createdAt": 1797447426985
+  },
+  {
+    "id": "santos-2026-27-titular-o7v9",
+    "team": "Santos",
+    "season": "2026/27",
+    "model": "Titular",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/santos-2026-27-titular-o7v9-0-mxqhuku4mh7i.jpg",
+      "assets/produtos/santos-2026-27-titular-o7v9-1-mxqhuku4w7rq.jpg",
+      "assets/produtos/santos-2026-27-titular-o7v9-2-mxqhuku57z2r.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "",
+    "description": "",
+    "createdAt": 1797447358323
+  },
+  {
+    "id": "palmeiras-2026-27-terceira-8uz8",
+    "team": "Palmeiras",
+    "season": "2026/27",
+    "model": "Terceira",
+    "category": "brasileiros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 109.9,
+    "images": [
+      "assets/produtos/palmeiras-2026-27-terceira-8uz8-0-mxqhuku5f48z.jpg",
+      "assets/produtos/palmeiras-2026-27-terceira-8uz8-1-mxqhuku5mk0k.jpg",
+      "assets/produtos/palmeiras-2026-27-terceira-8uz8-2-mxqhuku5oogt.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Terceira",
+    "description": "",
+    "createdAt": 1797447299269
+  },
   {
     "id": "sport-2026-27-titular-cajh",
     "team": "Sport",
