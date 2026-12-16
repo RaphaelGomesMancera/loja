@@ -1,11 +1,307 @@
-/* Exportado em 16/12/2026, 17:51:04 */
+/* Exportado em 16/12/2026, 18:15:59 */
 window.MB_PRODUCTS = [
+  {
+    "id": "milan-2007-retro-dl58",
+    "team": "Milan",
+    "season": "2007",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/milan-2007-retro-dl58-0-mxqmplkq4tk3.jpg",
+      "assets/produtos/milan-2007-retro-dl58-1-mxqmplkqe0d2.jpg",
+      "assets/produtos/milan-2007-retro-dl58-2-mxqmplkq96wf.jpg",
+      "assets/produtos/milan-2007-retro-dl58-3-mxqmplkqyymf.jpg",
+      "assets/produtos/milan-2007-retro-dl58-4-mxqmplkqq8oq.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Final Champions",
+    "description": "",
+    "createdAt": 1797455685540
+  },
+  {
+    "id": "argentina-1986-retro-c4rx",
+    "team": "Argentina",
+    "season": "1986",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/argentina-1986-retro-c4rx-0-mxqmplkqu182.jpg",
+      "assets/produtos/argentina-1986-retro-c4rx-1-mxqmplkq1hus.jpg",
+      "assets/produtos/argentina-1986-retro-c4rx-2-mxqmplkqaptf.jpg",
+      "assets/produtos/argentina-1986-retro-c4rx-3-mxqmplkqxubr.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797455515351
+  },
+  {
+    "id": "alemanha-1990-retro-yinv",
+    "team": "Alemanha",
+    "season": "1990",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/alemanha-1990-retro-yinv-0-mxqmplkqi8ti.jpg",
+      "assets/produtos/alemanha-1990-retro-yinv-1-mxqmplkqjpl3.jpg",
+      "assets/produtos/alemanha-1990-retro-yinv-2-mxqmplkqmq2w.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797455470204
+  },
+  {
+    "id": "inglaterra-1980-retro-xmq0",
+    "team": "Inglaterra",
+    "season": "1980",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/inglaterra-1980-retro-xmq0-0-mxqmplkqqqjw.jpg",
+      "assets/produtos/inglaterra-1980-retro-xmq0-1-mxqmplkqc82r.jpg",
+      "assets/produtos/inglaterra-1980-retro-xmq0-2-mxqmplkq49y8.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797455424495
+  },
+  {
+    "id": "juventus-1998-99-retro-b6ji",
+    "team": "Juventus",
+    "season": "1998/99",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/juventus-1998-99-retro-b6ji-0-mxqmplkqdt41.jpg",
+      "assets/produtos/juventus-1998-99-retro-b6ji-1-mxqmplkqw3xh.jpg",
+      "assets/produtos/juventus-1998-99-retro-b6ji-2-mxqmplkqnt5l.jpg",
+      "assets/produtos/juventus-1998-99-retro-b6ji-3-mxqmplkqroai.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797455330491
+  },
+  {
+    "id": "inglaterra-1980-retro-4q9k",
+    "team": "Inglaterra",
+    "season": "1980",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/inglaterra-1980-retro-4q9k-0-mxqmplkq08wy.jpg",
+      "assets/produtos/inglaterra-1980-retro-4q9k-1-mxqmplkqmbok.jpg",
+      "assets/produtos/inglaterra-1980-retro-4q9k-2-mxqmplkqpvuc.jpg",
+      "assets/produtos/inglaterra-1980-retro-4q9k-3-mxqmplkq1pqj.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797455260039
+  },
+  {
+    "id": "juventus-2014-15-retro-0t9g",
+    "team": "Juventus",
+    "season": "2014/15",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/juventus-2014-15-retro-0t9g-0-mxqmplkq3rt8.jpg",
+      "assets/produtos/juventus-2014-15-retro-0t9g-1-mxqmplkqmquo.jpg",
+      "assets/produtos/juventus-2014-15-retro-0t9g-2-mxqmplkqzefi.jpg",
+      "assets/produtos/juventus-2014-15-retro-0t9g-3-mxqmplkqqk9v.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797454963866
+  },
+  {
+    "id": "lazio-1998-retro-anvg",
+    "team": "Lazio",
+    "season": "1998",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/lazio-1998-retro-anvg-0-mxqmplkqqvyy.jpg",
+      "assets/produtos/lazio-1998-retro-anvg-1-mxqmplkqiv8d.jpg",
+      "assets/produtos/lazio-1998-retro-anvg-2-mxqmplkqcdq1.jpg",
+      "assets/produtos/lazio-1998-retro-anvg-3-mxqmplkqnpxq.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797454868905
+  },
+  {
+    "id": "chelsea-2012-13-retro-1mm4",
+    "team": "Chelsea",
+    "season": "2012/13",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/chelsea-2012-13-retro-1mm4-0-mxqmplkqv6l2.jpg",
+      "assets/produtos/chelsea-2012-13-retro-1mm4-1-mxqmplkqjya6.jpg",
+      "assets/produtos/chelsea-2012-13-retro-1mm4-2-mxqmplkqlqmk.jpg",
+      "assets/produtos/chelsea-2012-13-retro-1mm4-3-mxqmplkqe7m0.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797454454769
+  },
   {
     "id": "corinthians-2010-retro-47ql",
     "team": "Corinthians",
     "season": "2010",
     "model": "Retrô",
-    "category": "brasileiros",
+    "category": "retros",
     "sizes": [
       "P",
       "M",
@@ -36,7 +332,7 @@ window.MB_PRODUCTS = [
     "team": "Inter de Milão",
     "season": "1993/94",
     "model": "Retrô",
-    "category": "brasileiros",
+    "category": "retros",
     "sizes": [
       "P",
       "M",
@@ -167,7 +463,7 @@ window.MB_PRODUCTS = [
     "team": "Chelsea",
     "season": "2026/27",
     "model": "Terceira",
-    "category": "brasileiros",
+    "category": "europeias",
     "sizes": [
       "P",
       "M",
