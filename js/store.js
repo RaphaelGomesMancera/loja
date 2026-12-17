@@ -4,7 +4,7 @@
 (function () {
   var MB = window.MB, sb = MB.config.supabase || {};
   var remote = !!(sb.url && sb.anonKey);
-  var LOCAL = 'mb_products_local_v1', CACHE = 'mb_products_cache_v1', SESS = 'mb_admin_session_v1';
+  var DIRTY = 'mb_dirty_v1', DELETED = 'mb_deleted_v1', LASTPUB = 'mb_lastpub_v1', LOCAL = 'mb_products_local_v1', CACHE = 'mb_products_cache_v1', SESS = 'mb_admin_session_v1';
   var subs = [], products = [], state = { loading: false, error: false };
 
   function read(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
@@ -24,6 +24,9 @@
     return h;
   }
 
+  function markDirty(id) { var d = read(DIRTY) || [], x = read(DELETED) || []; if (d.indexOf(id) < 0) d.push(id); x = x.filter(function (i) { return i !== id; }); write(DIRTY, d); write(DELETED, x); }
+  function markDeleted(id) { var d = (read(DIRTY) || []).filter(function (i) { return i !== id; }), x = read(DELETED) || []; if (x.indexOf(id) < 0) x.push(id); write(DIRTY, d); write(DELETED, x); }
+
   var S = MB.store = {
     remote: remote, state: state,
     all: function () { return products; },
@@ -39,7 +42,20 @@
         state.loading = !c;
       } else {
         var l = read(LOCAL);
-        products = sortP((l || seed).map(norm));
+        if (!l) products = sortP(seed.map(norm));
+        else {
+          // rascunho = lista publicada (sempre atualizada) + as alterações pendentes deste aparelho
+          var dirty = read(DIRTY) || [], del = read(DELETED) || [], recent = Date.now() - (read(LASTPUB) || 0) < 15 * 60000;
+          var byId = {}; l.forEach(function (p) { byId[p.id] = p; });
+          var seedIds = {}, out = [];
+          seed.forEach(function (sp) {
+            seedIds[sp.id] = 1; if (del.indexOf(sp.id) >= 0) return;
+            out.push((byId[sp.id] && (recent || dirty.indexOf(sp.id) >= 0)) ? byId[sp.id] : sp);
+          });
+          l.forEach(function (p) { if (!seedIds[p.id] && del.indexOf(p.id) < 0) out.push(p); });
+          products = sortP(out.map(norm));
+          write(LOCAL, products);
+        }
       }
     },
 
@@ -91,7 +107,7 @@
         if (i >= 0) products[i] = p; else products.unshift(p);
         products = sortP(products);
         if (!write(LOCAL, products)) return Promise.reject(new Error('Memória do navegador cheia. Use fotos menores ou configure o Supabase.'));
-        notify(); return Promise.resolve(p);
+        markDirty(p.id); notify(); return Promise.resolve(p);
       }
       return S.token().then(function (tok) {
         var body = { id: p.id, data: p };
@@ -100,7 +116,7 @@
     },
     remove: function (id) {
       var p = S.get(id);
-      if (!remote) { products = products.filter(function (x) { return x.id !== id; }); write(LOCAL, products); notify(); return Promise.resolve(); }
+      if (!remote) { products = products.filter(function (x) { return x.id !== id; }); write(LOCAL, products); markDeleted(id); notify(); return Promise.resolve(); }
       return S.token().then(function (tok) {
         var pre = sb.url + '/storage/v1/object/public/' + sb.bucket + '/';
         var paths = ((p && p.images) || []).filter(function (u) { return u.indexOf(pre) === 0; }).map(function (u) { return u.slice(pre.length); });
@@ -133,8 +149,9 @@
         }).then(function (r) { if (!r.ok) throw new Error('Falha ao enviar a foto (' + r.status + ').'); return sb.url + '/storage/v1/object/public/' + sb.bucket + '/' + path; });
       });
     },
-    replaceLocal: function (list) { products = sortP(list.map(norm)); write(LOCAL, products); notify(); },
-    discardLocal: function () { try { localStorage.removeItem(LOCAL); } catch (e) {} },
+    replaceLocal: function (list) { products = sortP(list.map(norm)); write(LOCAL, products); write(DIRTY, []); write(DELETED, []); write(LASTPUB, Date.now()); notify(); },
+    discardLocal: function () { try { [LOCAL, DIRTY, DELETED, LASTPUB].forEach(function (k) { localStorage.removeItem(k); }); } catch (e) {} },
+    pending: function () { return { dirty: read(DIRTY) || [], deleted: read(DELETED) || [] }; },
     exportFile: function (list) {
       var clean = (list || products).map(function (p) { return p; });
       return '/* Exportado em ' + new Date().toLocaleString('pt-BR') + ' */\nwindow.MB_PRODUCTS = ' + JSON.stringify(clean, null, 2) + ';\n';

@@ -21,12 +21,13 @@
     else if (name === 'favoritos') { html = V.favs(); document.title = 'Favoritos — Manto da Bola'; }
     else if (name === 'contato') { html = V.contact(); document.title = 'Contato — Manto da Bola'; }
     else if (name === 'politicas') { html = V.policy(p[1]); document.title = 'Políticas — Manto da Bola'; }
-    else if (name === 'admin') { html = MB.admin.html(); document.title = 'Painel — Manto da Bola'; }
+    else if (name === cfg.rotaAdmin) { html = MB.admin.html(); document.title = 'Painel — Manto da Bola'; }
     else html = V.home();
     var view = $('#view');
     view.innerHTML = html;
-    if (name !== 'camisa' && !/^home|camisas|categoria|promocoes|combo|favoritos|contato|politicas|admin$/.test(name)) name = 'home';
-    if (name === 'admin') MB.admin.mount();
+    var isAdmin = name === cfg.rotaAdmin;
+    if (!isAdmin && !/^(home|camisas|categoria|camisa|promocoes|combo|favoritos|contato|politicas)$/.test(name)) name = 'home';
+    if (isAdmin) MB.admin.mount();
     if (lastPath !== r.path) { window.scrollTo(0, 0); view.classList.remove('page-in'); void view.offsetWidth; view.classList.add('page-in'); galIdx = 0; pdpQty = 1; }
     lastPath = r.path;
     var navKey = (name === 'categoria' || name === 'camisa') ? 'camisas' : name;
@@ -36,6 +37,7 @@
   }
   function heroVideo() {
     var v = $('#heroVideo'); if (!v) return;
+    v.addEventListener('error', function () { var im = new Image(); im.alt = ''; im.style.cssText = 'width:100%;height:100%;object-fit:cover;display:block'; im.onerror = function () { im.src = cfg.logo; im.style.objectFit = 'contain'; }; im.src = 'assets/hero-poster.jpg'; if (v.parentNode) v.parentNode.replaceChild(im, v); }, true);
     v.muted = true; var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var play = function () { if (!reduce) { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); } };
     play(); v.addEventListener('click', function () { v.paused ? v.play() : v.pause(); });
@@ -230,17 +232,30 @@
   document.addEventListener('touchstart', function (e) { if (e.target.closest('#galMain')) tx = e.touches[0].clientX; }, { passive: true });
   document.addEventListener('touchend', function (e) { if (e.target.closest('#galMain') && tx) { var dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 40) galSet(galIdx + (dx < 0 ? 1 : -1)); tx = 0; } }, { passive: true });
 
+  function snow() {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var host = $('#snow'), n = window.innerWidth < 700 ? 16 : 34, h = '';
+    for (var i = 0; i < n; i++) {
+      var s = 3 + Math.random() * 5, d = 9 + Math.random() * 12;
+      h += '<i style="left:' + (Math.random() * 100).toFixed(1) + '%;width:' + s.toFixed(1) + 'px;height:' + s.toFixed(1) + 'px;opacity:' + (0.35 + Math.random() * 0.5).toFixed(2) + ';animation-duration:' + d.toFixed(1) + 's,' + (3 + Math.random() * 3).toFixed(1) + 's;animation-delay:-' + (Math.random() * d).toFixed(1) + 's,-' + (Math.random() * 4).toFixed(1) + 's"></i>';
+    }
+    host.innerHTML = h;
+  }
+
   /* ---------- Início ---------- */
   function init() {
     $('[data-act=open-search]').innerHTML = I.search; $('#favBtn').insertAdjacentHTML('afterbegin', I.heart); $('#cartBtn').insertAdjacentHTML('afterbegin', I.cart);
     $('#burger').innerHTML = I.menu;
     $('#instaBtn').innerHTML = I.insta + ' @' + cfg.instagram; $('#instaBtn').href = cfg.instagramUrl;
     $('#mInsta').innerHTML = I.insta + ' Instagram'; $('#mInsta').href = cfg.instagramUrl;
+    $('#instaM').innerHTML = I.insta; $('#instaM').href = cfg.instagramUrl;
+    $$('.brand img').forEach(function (im) { im.src = cfg.logo; });
+    if (cfg.tema === 'natal') { document.body.classList.add('natal'); $('#topbar .wrap').innerHTML = '<span>🎄 Natal <b>Manto da Bola</b></span><span>Garanta seu <b>presente de Natal</b></span><span>3 camisas por <b>' + brl(cfg.pacotes[3]) + '</b></span>'; snow(); }
     $('#waFloat').innerHTML = I.wa; $('#waFloat').href = C.whatsappUrl('Olá! Vim pelo site da Manto da Bola e gostaria de ajuda.');
     $('#footer').innerHTML = V.footer();
     MB.store.init(); C.syncPrices(); updateCounters(); render();
     C.subscribe(function () { updateCounters(); if ($('#cart').classList.contains('open')) { if (!C.items.length) cartStep = 'cart'; var body = $('.c-body'), top = body ? body.scrollTop : 0; renderCart(); body = $('.c-body'); if (body) body.scrollTop = top; } });
-    MB.store.subscribe(function () { C.syncPrices(); var n = parse().parts[0]; if (n === 'admin') MB.admin.redraw(); else if (!(n === 'camisas' && document.activeElement && /INPUT|SELECT/.test(document.activeElement.tagName))) render(); });
+    MB.store.subscribe(function () { C.syncPrices(); var n = parse().parts[0]; if (n === cfg.rotaAdmin) MB.admin.redraw(); else if (!(n === 'camisas' && document.activeElement && /INPUT|SELECT/.test(document.activeElement.tagName))) render(); });
     window.addEventListener('hashchange', render);
     MB.store.refresh();
   }

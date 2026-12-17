@@ -474,3 +474,50 @@ a.tier{display:block;color:inherit;cursor:pointer}
 .combo-tabs .chip{padding:11px 16px;font-size:14px}
 .slots{margin-inline:0}
 @media(max-width:480px){.hero-art .arch{width:78%}.combo-tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.combo-tabs .chip{flex:none}.tier .pick{padding:12px 18px}}
+
+/* Instagram no topo (celular) */
+.insta-m{border-color:var(--gold-d);color:var(--gold-l);background:rgba(201,162,75,.08)}
+@media(min-width:960px){.insta-m{display:none}}
+@media(max-width:420px){.hd .wrap{gap:10px}.hd-actions{gap:7px}.iconbtn{width:40px;height:40px}.brand img{width:50px;height:50px}}
+
+/* ===== TEMA DE NATAL ===== */
+#snow{position:fixed;inset:0;z-index:40;pointer-events:none;overflow:hidden}
+#snow i{position:absolute;top:-12px;border-radius:50%;background:#fff;box-shadow:0 0 6px rgba(255,255,255,.8);animation-name:snowfall,sway;animation-timing-function:linear,ease-in-out;animation-iteration-count:infinite,infinite}
+@keyframes snowfall{to{transform:translateY(105vh)}}
+@keyframes sway{50%{margin-left:22px}}
+body.natal .topbar{background:linear-gradient(90deg,#6f0a15,#c8102e 50%,#6f0a15);border-bottom:1px solid #e8c874;color:#fff}
+body.natal .topbar b{color:#ffe9a8}
+body.natal .topbar span+span{display:none}
+@media(min-width:760px){body.natal .topbar span+span{display:inline}}
+body.natal .topbar .wrap{padding:9px 0}
+body.natal header.hd{border-bottom-color:rgba(232,200,116,.35)}
+body.natal header.hd::after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:9px;pointer-events:none;
+  background:radial-gradient(circle at 10px 4px,#ff3b4e 3px,transparent 4px) 0 0/80px 9px,radial-gradient(circle at 30px 4px,#ffd35a 3px,transparent 4px) 0 0/80px 9px,radial-gradient(circle at 50px 4px,#3bd16f 3px,transparent 4px) 0 0/80px 9px,radial-gradient(circle at 70px 4px,#fff 3px,transparent 4px) 0 0/80px 9px;
+  filter:drop-shadow(0 0 4px rgba(255,205,110,.75));animation:twinkle 2.2s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.5}to{opacity:1}}
+body.natal .brand img{border-radius:0;box-shadow:none;width:66px;height:66px;margin:-4px -4px -4px 0}
+body.natal .ft img.lg{border-radius:0;box-shadow:none;width:150px}
+body.natal .hero::before{background:radial-gradient(600px 420px at 78% 45%,rgba(201,162,75,.2),transparent 65%),radial-gradient(520px 380px at 8% 0,rgba(200,16,46,.22),transparent 70%)}
+body.natal .eyebrow{color:#ff8a96}
+body.natal .eyebrow::before{background:linear-gradient(90deg,#c8102e,#e8c874)}
+body.natal .tier .save{background:rgba(200,16,46,.14);color:#ff9aa5}
+body.natal .ribbon{background:linear-gradient(135deg,#a50d22,#e0213c);color:#fff;box-shadow:0 8px 22px -6px rgba(224,33,60,.7)}
+body.natal .tier.best{background:linear-gradient(160deg,#241518,#13120f) padding-box,linear-gradient(135deg,#e0213c,#e8c874 55%,#2e9e63) border-box}
+body.natal .btn-gold{box-shadow:0 8px 28px -8px rgba(201,162,75,.6),0 0 0 1px rgba(255,255,255,.04) inset}
+body.natal .wa-float{bottom:16px}
+.natal-banner{padding:6px 0 0}
+.nb{position:relative;display:grid;gap:26px;padding:34px 26px;border-radius:24px;border:1.5px solid #e8c874;overflow:hidden;
+  background:radial-gradient(520px 260px at 100% 0,rgba(200,16,46,.45),transparent 70%),radial-gradient(420px 220px at 0 100%,rgba(46,158,99,.28),transparent 70%),linear-gradient(135deg,#1b0d10,#0d0d0f)}
+@media(min-width:900px){.nb{grid-template-columns:1.15fr .85fr;align-items:center;padding:44px 48px}}
+.nb-cd{display:inline-block;padding:8px 14px;border-radius:99px;background:rgba(200,16,46,.2);border:1px solid rgba(255,138,150,.5);color:#ffb3bc;font:700 12px/1 var(--fb);letter-spacing:.12em;text-transform:uppercase}
+.nb h2{font-size:clamp(34px,5.4vw,60px);font-style:italic;margin:16px 0 12px}
+.nb p{color:#d9d3c6;max-width:520px;margin-bottom:22px}
+.nb-btns{display:flex;gap:12px;flex-wrap:wrap}
+.nb-gifts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.nb-gifts a{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:2px;padding:22px 8px;border-radius:16px;border:1px solid var(--line2);background:rgba(255,255,255,.03);font:600 12px/1.2 var(--fb);letter-spacing:.08em;text-transform:uppercase;color:#d9d3c6;transition:.3s}
+.nb-gifts a b{font:800 40px/1 var(--fd);color:#fff}
+.nb-gifts a span{font:800 17px/1.1 var(--fd);letter-spacing:.04em;color:var(--gold-l);margin-top:4px}
+.nb-gifts a em{position:absolute;top:-11px;left:50%;transform:translateX(-50%);white-space:nowrap;font:800 10px/1 var(--fb);font-style:normal;letter-spacing:.1em;padding:6px 10px;border-radius:99px;background:linear-gradient(135deg,#a50d22,#e0213c);color:#fff}
+.nb-gifts a:hover{transform:translateY(-4px);border-color:var(--gold)}
+.nb-gifts a.best{border-color:#e8c874;background:rgba(201,162,75,.08)}
+@media(max-width:480px){.nb{padding:28px 18px}.nb-gifts a{padding:20px 4px}.nb-gifts a b{font-size:34px}.nb-gifts a em{font-size:9px}}

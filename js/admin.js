@@ -1,4 +1,4 @@
-/* Painel do administrador (#/admin): cadastrar, editar, excluir camisas e enviar fotos */
+/* Painel do administrador (endereço secreto, veja rotaAdmin em config.js): cadastrar, editar, excluir camisas e enviar fotos */
 (function () {
   var MB = window.MB, cfg = MB.config, esc = MB.esc, I = MB.icon, $ = MB.$;
   var draft = null, filterQ = '', root = null, busy = false;
@@ -107,8 +107,35 @@
       .then(function (r) { if (!r.ok) throw ghErr(r, 'salvar ' + path); return r.json(); });
   }
   function utf8b64(str) { var b = new TextEncoder().encode(str), s = ''; for (var i = 0; i < b.length; i += 8192) s += String.fromCharCode.apply(null, b.subarray(i, i + 8192)); return btoa(s); }
+  function ghRemoteList(c) {
+    var h = ghHead(c.token); h.Accept = 'application/vnd.github.raw+json';
+    return fetch(ghUrl(c, 'data/products.js') + '?ref=' + encodeURIComponent(c.branch), { headers: h }).then(function (r) {
+      if (r.status === 404) return [];
+      if (!r.ok) throw ghErr(r, 'conferir as camisas já publicadas');
+      return r.text();
+    }).then(function (t) {
+      if (Array.isArray(t)) return t;
+      try { return JSON.parse(t.replace(/^[\s\S]*?window\.MB_PRODUCTS\s*=\s*/, '').replace(/;\s*$/, '')); } catch (e) { throw new Error('Não consegui ler a lista publicada. Por segurança, nada foi enviado.'); }
+    });
+  }
   function ghPublish(c, say) {
-    var list = JSON.parse(JSON.stringify(MB.store.all())), jobs = [];
+    say('Conferindo as camisas que já estão no site…');
+    return ghRemoteList(c).then(function (remote) {
+      var mine = MB.store.all(), ids = {}, del = MB.store.pending().deleted;
+      mine.forEach(function (p) { ids[p.id] = 1; });
+      var missing = remote.filter(function (r) { return !ids[r.id] && del.indexOf(r.id) < 0; });
+      if (!mine.length && remote.length) throw new Error('A lista deste aparelho está vazia e o site tem ' + remote.length + ' camisa(s). Nada foi enviado. Use “Descartar rascunho e usar o publicado”.');
+      var extra = [];
+      if (missing.length) {
+        var ok = window.confirm('ATENÇÃO: o site já tem ' + missing.length + ' camisa(s) que NÃO estão neste aparelho.\n\nOK = manter essas camisas e juntar com as suas (recomendado)\nCancelar = não publicar agora');
+        if (!ok) throw new Error('Publicação cancelada. Use “Descartar rascunho e usar o publicado” para trazer as camisas do site.');
+        extra = missing;
+      }
+      return doPublish(c, say, extra);
+    });
+  }
+  function doPublish(c, say, extra) {
+    var list = JSON.parse(JSON.stringify(MB.store.all().concat(extra || []))), jobs = [];
     list.forEach(function (p) {
       p.images = p.images.map(function (u, i) {
         var m = /^data:image\/(\w+);base64,(.+)$/.exec(u); if (!m) return u;
@@ -122,16 +149,17 @@
     return chain.then(function () { say('Salvando a lista de camisas…'); return ghPut(c, 'data/products.js', utf8b64(MB.store.exportFile(list)), 'Atualiza camisas pelo painel'); })
       .then(function () { MB.store.replaceLocal(list); return list.length; });
   }
+  function pendHtml() { var p = MB.store.pending(); var n = p.dirty.length + p.deleted.length; return n ? 'Alterações ainda não publicadas: ' + p.dirty.length + ' camisa(s) novas/editadas e ' + p.deleted.length + ' excluída(s).' : 'Tudo o que está aqui já foi publicado.'; }
   function ghHtml() {
     var c = ghCfg();
     return '<div class="panel" style="margin-top:22px"><h2>Publicar para todos (GitHub)</h2>' +
-      '<p style="color:var(--muted);font-size:14px;margin-bottom:14px">Enquanto você cadastra, as camisas ficam só neste navegador. Clique em <b>Publicar</b> para enviar camisas e fotos ao seu repositório — em 1 a 2 minutos todos veem no site.</p>' +
+      '<p style="color:var(--muted);font-size:14px;margin-bottom:14px">Enquanto você cadastra, as camisas ficam só neste navegador (antes de publicar, o painel confere o que já está no site e não deixa apagar camisas sem querer). Clique em <b>Publicar</b> para enviar camisas e fotos ao seu repositório — em 1 a 2 minutos todos veem no site.</p>' +
       '<div class="fgrid"><div class="fld"><label for="gh-owner">Usuário do GitHub</label><input id="gh-owner" value="' + esc(c.owner || '') + '" placeholder="ex.: mantodabola"></div>' +
       '<div class="fld"><label for="gh-repo">Nome do repositório</label><input id="gh-repo" value="' + esc(c.repo || '') + '" placeholder="ex.: loja"></div>' +
       '<div class="fld"><label for="gh-branch">Branch</label><input id="gh-branch" value="' + esc(c.branch) + '"></div>' +
       '<div class="fld"><label for="gh-token">Token de acesso</label><input id="gh-token" type="password" autocomplete="off" value="' + esc(c.token || '') + '" placeholder="github_pat_…"></div></div>' +
       '<div class="stack"><button class="btn btn-gold" data-a="gh-publish">Publicar no GitHub</button><button class="btn btn-dark btn-sm" data-a="gh-discard">Descartar rascunho e usar o publicado</button></div>' +
-      '<p id="ghStatus" class="c-note" style="text-align:left;margin-top:12px"></p>' +
+      '<p id="ghStatus" class="c-note" style="text-align:left;margin-top:12px">' + pendHtml() + '</p>' +
       '<details class="adv"><summary>Como criar o token (uma vez só)</summary><ol style="color:var(--muted);font-size:13.5px;padding-left:20px;line-height:1.7"><li>No GitHub: foto do perfil → <b>Settings</b> → <b>Developer settings</b> → <b>Personal access tokens</b> → <b>Fine-grained tokens</b> → <b>Generate new token</b>.</li><li>Em <b>Repository access</b> escolha <b>Only select repositories</b> e marque só o repositório da loja.</li><li>Em <b>Permissions → Repository permissions</b> coloque <b>Contents: Read and write</b>.</li><li>Gere, copie o token e cole acima. Ele fica salvo só neste navegador — não compartilhe.</li></ol></details></div>';
   }
 

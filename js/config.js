@@ -27,6 +27,13 @@ MB.config = {
   ],
   pagamentos: ['A combinar', 'Pix', 'Cartão de crédito', 'Cartão de débito'],
 
+  // Endereço secreto do painel: https://mantodabola.com.br/#/<rotaAdmin>  (não há link para ele no site)
+  rotaAdmin: 'gestao-mb-4k7q',
+
+  // Tema de Natal: 'natal' liga (visual, neve, ofertas e logo de Natal). Deixe '' para voltar ao normal depois das festas.
+  tema: 'natal',
+  logoNatal: 'assets/logo-natal.png',
+
   categorias: [
     { id: 'brasileiros', nome: 'Times Brasileiros', curto: 'Brasileiros', desc: 'Os maiores clubes do Brasil, do Sul ao Nordeste.' },
     { id: 'selecoes',    nome: 'Seleções',          curto: 'Seleções',    desc: 'Vista a camisa da sua seleção favorita.' },
@@ -48,3 +55,4 @@ MB.config = {
   // Senha do painel no MODO LOCAL (sem Supabase). Troque! Não é segurança real.
   senhaAdminLocal: 'Mantodabuela1010'
 };
+MB.config.logo = MB.config.tema === 'natal' ? MB.config.logoNatal : 'assets/logo.png';

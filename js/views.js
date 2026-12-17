@@ -38,11 +38,24 @@
     return '<div class="tiers">' +
       '<a class="tier reveal" href="#/combo?n=1"><div class="q">1 camisa</div><div class="big">' + big(P[1]) + '</div><div class="each">preço normal</div><span class="pick">Escolher camisa ' + I.arrow + '</span></a>' +
       '<a class="tier reveal" href="#/combo?n=2"><div class="q">2 camisas</div><div class="big">' + big(P[2]) + '</div><div class="each">' + brl(P[2] / 2) + ' cada</div><span class="save">Economize ' + brl(e2) + '</span><span class="pick">Escolher 2 camisas ' + I.arrow + '</span></a>' +
-      '<a class="tier best reveal" href="#/combo?n=3"><span class="ribbon">★ Melhor oferta</span><div class="q">3 camisas</div><div class="big">' + big(P[3]) + '</div><div class="each">' + brl(P[3] / 3) + ' cada</div><span class="save">Economize ' + brl(e3) + '</span><span class="pick">Escolher 3 camisas ' + I.arrow + '</span></a>' +
+      '<a class="tier best reveal" href="#/combo?n=3"><span class="ribbon">' + (natal() ? '🎄 Melhor presente' : '★ Melhor oferta') + '</span><div class="q">3 camisas</div><div class="big">' + big(P[3]) + '</div><div class="each">' + brl(P[3] / 3) + ' cada</div><span class="save">Economize ' + brl(e3) + '</span><span class="pick">Escolher 3 camisas ' + I.arrow + '</span></a>' +
       '</div>';
   }
+  var natal = function () { return cfg.tema === 'natal'; };
+  function natalDays() { var n = new Date(), y = n.getFullYear(), d = Math.round((new Date(y, 11, 25) - new Date(y, n.getMonth(), n.getDate())) / 864e5); return d; }
+  V.natalBanner = function () {
+    if (!natal()) return '';
+    var d = natalDays(); if (d < 0) return '';
+    var cd = d === 0 ? 'É hoje! 🎅' : d === 1 ? 'Falta 1 dia para o Natal' : 'Faltam ' + d + ' dias para o Natal';
+    return '<section class="natal-banner"><div class="wrap"><div class="nb reveal"><div class="nb-t"><span class="nb-cd">🎄 ' + cd + '</span><h2>Venha garantir seu <span class="gold-t">presente de Natal!</span></h2>' +
+      '<p>Dê de presente a camisa do time do coração. Quanto mais você leva, mais economiza. Peça logo e confirme o prazo de entrega pelo WhatsApp.</p>' +
+      '<div class="nb-btns"><a class="btn btn-gold" href="#/combo?n=3">🎁 Escolher meu presente</a><a class="btn btn-ghost" href="#/promocoes">Ver ofertas</a></div></div>' +
+      '<div class="nb-gifts"><a href="#/combo?n=1"><b>1</b> camisa<span>' + brl(cfg.pacotes[1]) + '</span></a><a href="#/combo?n=2"><b>2</b> camisas<span>' + brl(cfg.pacotes[2]) + '</span></a><a class="best" href="#/combo?n=3"><em>🎁 Melhor presente</em><b>3</b> camisas<span>' + brl(cfg.pacotes[3]) + '</span></a></div></div></div></section>';
+  };
   V.offers = function (title) {
-    return '<section class="sec offers"><div class="wrap"><div class="offer-head reveal"><span class="eyebrow">Ofertas</span><h2>' + (title || 'Quanto mais você leva, <span class="gold-t">mais economiza!</span>') + '</h2><p>O desconto é aplicado automaticamente no carrinho — a cada 3 camisas você paga ' + brl(cfg.pacotes[3]) + '.<br><b style="color:var(--gold-l)">Toque numa opção para escolher suas camisas.</b></p></div>' + tiersHtml() +
+    var nt = natal(), eb = nt ? '🎁 Ofertas de Natal' : 'Ofertas';
+    if (!title) title = nt ? 'Quanto mais você leva, <span class="gold-t">mais economiza no Natal!</span>' : 'Quanto mais você leva, <span class="gold-t">mais economiza!</span>';
+    return '<section class="sec offers"><div class="wrap"><div class="offer-head reveal"><span class="eyebrow">' + eb + '</span><h2>' + title + '</h2><p>O desconto é aplicado automaticamente no carrinho — a cada 3 camisas você paga ' + brl(cfg.pacotes[3]) + '.<br><b style="color:var(--gold-l)">Toque numa opção para escolher suas camisas.</b></p></div>' + tiersHtml() +
       '<div class="offer-cta"><a class="btn btn-gold" href="#/combo">Monte seu combo de 3 ' + I.arrow + '</a><a class="btn btn-ghost" href="#/camisas">Ver todas as camisas</a></div></div></section>';
   };
 
@@ -63,13 +76,14 @@
     var combo3 = vis.slice(0, 3).map(function (p) { return '<img src="' + esc(MB.cover(p)) + '" alt="" ' + (MB.hasPhoto(p) ? 'style="border-radius:14px"' : '') + '>'; }).join('');
     return '' +
       '<section class="hero"><div class="wrap"><div>' +
-        '<span class="eyebrow">Camisas de futebol do mundo todo</span>' +
+        '<span class="eyebrow">' + (natal() ? '🎄 Natal Manto da Bola' : 'Camisas de futebol do mundo todo') + '</span>' +
         '<h1><span>Seu time.</span><span>Sua história.</span><span class="gold">Seu manto.</span></h1>' +
         '<p class="sub">Encontre as camisas que representam sua paixão pelo futebol.</p>' +
         '<div class="hero-cta"><a class="btn btn-gold" href="#/camisas">Conheça nossa coleção ' + I.arrow + '</a><a class="btn btn-ghost" href="#/combo">Monte seu combo</a></div>' +
         '<div class="hero-stats"><div><b>' + brl(cfg.pacotes[3]) + '</b>3 camisas</div><div><b>P ao G1</b>todos os tamanhos</div><div><b>WhatsApp</b>pedido rápido</div></div>' +
       '</div><div class="hero-art"><div class="arch"><div class="in"><video id="heroVideo" src="assets/hero.mp4" poster="assets/hero-poster.jpg" autoplay muted loop playsinline preload="auto" disablepictureinpicture aria-label="Camisas de futebol em destaque"></video></div></div>' +
       '<div class="float-badge">Leve 3 por<b>' + brl(cfg.pacotes[3]) + '</b></div></div></div></section>' +
+      V.natalBanner() +
       '<div class="perks"><div class="wrap">' +
         '<div class="perk">' + I.wa + '<div><b>Pedido no WhatsApp</b><span>Sem cadastro, sem complicação</span></div></div>' +
         '<div class="perk">' + I.star + '<div><b>Desconto automático</b><span>3 camisas por ' + brl(cfg.pacotes[3]) + '</span></div></div>' +
@@ -79,7 +93,7 @@
       '<section class="sec"><div class="wrap"><div class="sec-h reveal"><div><span class="eyebrow">Categorias</span><h2>Escolha seu manto</h2></div><a class="link" href="#/camisas">Ver tudo ' + I.arrow + '</a></div><div class="cats">' + cats + '</div></div></section>' +
       V.offers() +
       '<section class="sec"><div class="wrap"><div class="sec-h reveal"><div><span class="eyebrow">Destaques</span><h2>As mais desejadas</h2></div><a class="link" href="#/camisas">Ver todas ' + I.arrow + '</a></div>' + productsOrState(feat, 'g4') + '</div></section>' +
-      '<section class="sec" style="padding-top:0"><div class="wrap"><div class="combo-banner reveal"><span class="eyebrow">Novidade</span><h2>Monte seu <span class="gold-t">combo de 3</span></h2><p>Escolha três camisas e tamanhos do seu jeito e pague só ' + brl(cfg.pacotes[3]) + '. Simples assim.</p><a class="btn btn-gold" href="#/combo">Montar meu combo ' + I.arrow + '</a><div class="shirts">' + combo3 + '</div></div></div></section>' +
+      '<section class="sec" style="padding-top:0"><div class="wrap"><div class="combo-banner reveal"><span class="eyebrow">' + (natal() ? '🎁 Presente' : 'Novidade') + '</span><h2>Monte seu <span class="gold-t">' + (natal() ? 'combo de presentes' : 'combo de 3') + '</span></h2><p>Escolha três camisas e tamanhos do seu jeito e pague só ' + brl(cfg.pacotes[3]) + '. Simples assim.</p><a class="btn btn-gold" href="#/combo">Montar meu combo ' + I.arrow + '</a><div class="shirts">' + combo3 + '</div></div></div></section>' +
       '<section class="sec" style="padding-top:0"><div class="wrap"><div class="cards3">' +
         '<div class="infoc reveal">' + I.insta + '<h3>Siga no Instagram</h3><p>Lançamentos, novidades e bastidores em @' + cfg.instagram + '.</p><a class="btn btn-ghost btn-sm" href="' + cfg.instagramUrl + '" target="_blank" rel="noopener">@' + cfg.instagram + '</a></div>' +
         '<div class="infoc reveal">' + I.wa + '<h3>Peça pelo WhatsApp</h3><p>Fale direto com a gente: ' + cfg.whatsappExibir + '. Tiramos dúvidas e fechamos seu pedido.</p><a class="btn btn-wa btn-sm" href="' + MB.cart.whatsappUrl('Olá! Vim pelo site da Manto da Bola.') + '" target="_blank" rel="noopener">Chamar agora</a></div>' +
@@ -229,11 +243,11 @@
 
   /* ---------- Rodapé ---------- */
   V.footer = function () {
-    return '<div class="wrap"><div class="ft-grid"><div><img class="lg" src="assets/logo.png" alt="Manto da Bola" loading="lazy"><p>Camisas de futebol do mundo todo. Seu time. Sua história. Seu manto.</p>' +
+    return '<div class="wrap"><div class="ft-grid"><div><img class="lg" src="' + cfg.logo + '" alt="Manto da Bola" loading="lazy"><p>Camisas de futebol do mundo todo. Seu time. Sua história. Seu manto.' + (natal() ? '<br>🎄 Boas Festas! Feliz Natal de toda a equipe Manto da Bola.' : '') + '</p>' +
       '<div class="soc"><a class="iconbtn" href="' + cfg.instagramUrl + '" target="_blank" rel="noopener" aria-label="Instagram">' + I.insta + '</a><a class="iconbtn" href="' + MB.cart.whatsappUrl('Olá! Vim pelo site da Manto da Bola.') + '" target="_blank" rel="noopener" aria-label="WhatsApp">' + I.wa + '</a></div></div>' +
       '<div><h4>Categorias</h4><ul>' + cfg.categorias.map(function (c) { return '<li><a href="#/categoria/' + c.id + '">' + esc(c.nome) + '</a></li>'; }).join('') + '<li><a href="#/combo">Monte seu combo</a></li></ul></div>' +
       '<div><h4>Políticas</h4><ul>' + Object.keys(POL).map(function (k) { return '<li><a href="#/politicas/' + k + '">' + POL[k][0] + '</a></li>'; }).join('') + '</ul></div>' +
       '<div><h4>Atendimento</h4><ul><li>WhatsApp: <a href="' + MB.cart.whatsappUrl('Olá! Vim pelo site da Manto da Bola.') + '" target="_blank" rel="noopener">' + cfg.whatsappExibir + '</a></li><li>Instagram: <a href="' + cfg.instagramUrl + '" target="_blank" rel="noopener">@' + cfg.instagram + '</a></li><li>Pedidos finalizados direto pelo WhatsApp</li><li>Tamanhos do P ao G1</li></ul></div></div>' +
-      '<div class="ft-bottom"><span>© ' + new Date().getFullYear() + ' Manto da Bola. Todos os direitos reservados.</span><a href="#/admin">Área da loja</a></div></div>';
+      '<div class="ft-bottom"><span>© ' + new Date().getFullYear() + ' Manto da Bola. Todos os direitos reservados.</span><span>mantodabola.com.br</span></div></div>';
   };
 })();
