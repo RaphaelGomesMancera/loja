@@ -107,17 +107,76 @@
       .then(function (r) { if (!r.ok) throw ghErr(r, 'salvar ' + path); return r.json(); });
   }
   function utf8b64(str) { var b = new TextEncoder().encode(str), s = ''; for (var i = 0; i < b.length; i += 8192) s += String.fromCharCode.apply(null, b.subarray(i, i + 8192)); return btoa(s); }
-  function ghRemoteList(c) {
-    var h = ghHead(c.token); h.Accept = 'application/vnd.github.raw+json';
-    return fetch(ghUrl(c, 'data/products.js') + '?ref=' + encodeURIComponent(c.branch), { headers: h }).then(function (r) {
-      if (r.status === 404) return [];
-      if (!r.ok) throw ghErr(r, 'conferir as camisas já publicadas');
-      return r.text();
-    }).then(function (t) {
-      if (Array.isArray(t)) return t;
-      try { return JSON.parse(t.replace(/^[\s\S]*?window\.MB_PRODUCTS\s*=\s*/, '').replace(/;\s*$/, '')); } catch (e) { throw new Error('Não consegui ler a lista publicada. Por segurança, nada foi enviado.'); }
-    });
-  }
+function ghRemoteList(c) {
+
+  var h = ghHead(c.token);
+  h.Accept = 'application/vnd.github+json';
+
+  return fetch(
+    ghUrl(c, 'data/products.js') + '?ref=' + encodeURIComponent(c.branch),
+    { headers: h }
+  ).then(function (r) {
+
+    if (r.status === 404) return null;
+
+    if (!r.ok) {
+      throw ghErr(r, 'conferir as camisas já publicadas');
+    }
+
+    return r.json();
+
+  }).then(function (file) {
+
+    if (!file) return [];
+
+    if (!file.content || file.encoding !== 'base64') {
+      throw new Error(
+        'O GitHub não retornou o conteúdo esperado de data/products.js. Nenhuma alteração foi publicada.'
+      );
+    }
+
+    // Decodifica o conteúdo Base64 recebido do GitHub
+    var binary = atob(file.content.replace(/\s/g, ''));
+    var bytes = new Uint8Array(binary.length);
+
+    for (var i = 0; i < binary.length; i++) {
+      bytes[i] = binary.charCodeAt(i);
+    }
+
+    var source = new TextDecoder('utf-8').decode(bytes);
+
+    // Extrai a lista de produtos do arquivo JavaScript
+    var match = source.match(
+      /window\.MB_PRODUCTS\s*=\s*([\s\S]*?)\s*;?\s*$/
+    );
+
+    if (!match) {
+      throw new Error(
+        'Não foi possível localizar a lista de produtos publicada. Nenhuma alteração foi enviada.'
+      );
+    }
+
+    try {
+
+      var products = JSON.parse(match[1]);
+
+      if (!Array.isArray(products)) {
+        throw new Error('A lista não é um array.');
+      }
+
+      return products;
+
+    } catch (e) {
+
+      throw new Error(
+        'Não consegui interpretar a lista publicada. Por segurança, nada foi enviado.'
+      );
+
+    }
+
+  });
+
+}
   function ghPublish(c, say) {
     say('Conferindo as camisas que já estão no site…');
     return ghRemoteList(c).then(function (remote) {
