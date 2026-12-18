@@ -100,83 +100,37 @@
     var h = r.status === 401 ? ' — token inválido ou expirado' : r.status === 403 ? ' — o token não tem permissão de escrita neste repositório' : r.status === 404 ? ' — confira usuário, repositório e branch' : r.status === 409 || r.status === 422 ? ' — tente de novo' : '';
     return new Error('GitHub (' + r.status + ') ao ' + what + h + '.');
   }
+  // Sempre sem cache e com endereço único: evita receber uma resposta antiga guardada pelo navegador
+  function ghGet(c, path) {
+    var u = ghUrl(c, path) + '?ref=' + encodeURIComponent(c.branch) + '&_=' + Date.now();
+    return fetch(u, { headers: ghHead(c.token), cache: 'no-store' }).then(function (r) {
+      if (r.status === 404) return null;
+      if (!r.ok) throw ghErr(r, 'ler ' + path);
+      return r.json();
+    });
+  }
+  function b64text(b64) { var bin = atob(String(b64).replace(/\s/g, '')), by = new Uint8Array(bin.length); for (var i = 0; i < bin.length; i++) by[i] = bin.charCodeAt(i); return new TextDecoder('utf-8').decode(by); }
+  function ghFileText(c, file) {
+    if (file.content && file.encoding === 'base64') return Promise.resolve(b64text(file.content));
+    // arquivos grandes: o GitHub não manda o conteúdo junto; busca pelo "blob"
+    var u = 'https://api.github.com/repos/' + encodeURIComponent(c.owner) + '/' + encodeURIComponent(c.repo) + '/git/blobs/' + file.sha + '?_=' + Date.now();
+    return fetch(u, { headers: ghHead(c.token), cache: 'no-store' }).then(function (r) { if (!r.ok) throw ghErr(r, 'ler a lista publicada'); return r.json(); }).then(function (j) { return b64text(j.content); });
+  }
   function ghPut(c, path, b64, msg) {
-    return fetch(ghUrl(c, path) + '?ref=' + encodeURIComponent(c.branch), { headers: ghHead(c.token) })
-      .then(function (r) { if (r.status === 404) return null; if (!r.ok) throw ghErr(r, 'ler ' + path); return r.json(); })
-      .then(function (ex) { var body = { message: msg, content: b64, branch: c.branch }; if (ex && ex.sha) body.sha = ex.sha; return fetch(ghUrl(c, path), { method: 'PUT', headers: ghHead(c.token), body: JSON.stringify(body) }); })
+    return ghGet(c, path)
+      .then(function (ex) { var body = { message: msg, content: b64, branch: c.branch }; if (ex && ex.sha) body.sha = ex.sha; return fetch(ghUrl(c, path), { method: 'PUT', headers: ghHead(c.token), body: JSON.stringify(body), cache: 'no-store' }); })
       .then(function (r) { if (!r.ok) throw ghErr(r, 'salvar ' + path); return r.json(); });
   }
   function utf8b64(str) { var b = new TextEncoder().encode(str), s = ''; for (var i = 0; i < b.length; i += 8192) s += String.fromCharCode.apply(null, b.subarray(i, i + 8192)); return btoa(s); }
-function ghRemoteList(c) {
-
-  var h = ghHead(c.token);
-  h.Accept = 'application/vnd.github+json';
-
-  return fetch(
-    ghUrl(c, 'data/products.js') + '?ref=' + encodeURIComponent(c.branch),
-    { headers: h }
-  ).then(function (r) {
-
-    if (r.status === 404) return null;
-
-    if (!r.ok) {
-      throw ghErr(r, 'conferir as camisas já publicadas');
-    }
-
-    return r.json();
-
-  }).then(function (file) {
-
-    if (!file) return [];
-
-    if (!file.content || file.encoding !== 'base64') {
-      throw new Error(
-        'O GitHub não retornou o conteúdo esperado de data/products.js. Nenhuma alteração foi publicada.'
-      );
-    }
-
-    // Decodifica o conteúdo Base64 recebido do GitHub
-    var binary = atob(file.content.replace(/\s/g, ''));
-    var bytes = new Uint8Array(binary.length);
-
-    for (var i = 0; i < binary.length; i++) {
-      bytes[i] = binary.charCodeAt(i);
-    }
-
-    var source = new TextDecoder('utf-8').decode(bytes);
-
-    // Extrai a lista de produtos do arquivo JavaScript
-    var match = source.match(
-      /window\.MB_PRODUCTS\s*=\s*([\s\S]*?)\s*;?\s*$/
-    );
-
-    if (!match) {
-      throw new Error(
-        'Não foi possível localizar a lista de produtos publicada. Nenhuma alteração foi enviada.'
-      );
-    }
-
-    try {
-
-      var products = JSON.parse(match[1]);
-
-      if (!Array.isArray(products)) {
-        throw new Error('A lista não é um array.');
-      }
-
-      return products;
-
-    } catch (e) {
-
-      throw new Error(
-        'Não consegui interpretar a lista publicada. Por segurança, nada foi enviado.'
-      );
-
-    }
-
-  });
-
-}
+  function ghRemoteList(c) {
+    return ghGet(c, 'data/products.js').then(function (file) {
+      if (!file) return [];
+      return ghFileText(c, file).then(function (t) {
+        try { return JSON.parse(t.replace(/^[\s\S]*?window\.MB_PRODUCTS\s*=\s*/, '').replace(/;\s*$/, '')); }
+        catch (e) { throw new Error('Não consegui ler a lista publicada. Por segurança, nada foi enviado.'); }
+      });
+    });
+  }
   function ghPublish(c, say) {
     say('Conferindo as camisas que já estão no site…');
     return ghRemoteList(c).then(function (remote) {
