@@ -1,5 +1,201 @@
-/* Exportado em 18/12/2026, 00:30:39 */
+/* Exportado em 18/12/2026, 00:41:13 */
 window.MB_PRODUCTS = [
+  {
+    "id": "sporting-portugal-2002-03-retro-rjhh",
+    "team": "Sporting (Portugal)",
+    "season": "2002/03",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/sporting-portugal-2002-03-retro-rjhh-0-mxsfxcv4k6yr.jpg",
+      "assets/produtos/sporting-portugal-2002-03-retro-rjhh-1-mxsfxcv4kyv6.jpg",
+      "assets/produtos/sporting-portugal-2002-03-retro-rjhh-2-mxsfxcv44f0z.jpg",
+      "assets/produtos/sporting-portugal-2002-03-retro-rjhh-3-mxsfxcv46wd5.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797565226212
+  },
+  {
+    "id": "coreia-do-sul-2002-retro-l2b0",
+    "team": "Coreia Do Sul",
+    "season": "2002",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/coreia-do-sul-2002-retro-l2b0-0-mxsfxcv4tvu5.jpg",
+      "assets/produtos/coreia-do-sul-2002-retro-l2b0-1-mxsfxcv4m3cl.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797565125849
+  },
+  {
+    "id": "franca-2000-retro-ap2l",
+    "team": "França",
+    "season": "2000",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/franca-2000-retro-ap2l-0-mxsfxcv402xh.jpg",
+      "assets/produtos/franca-2000-retro-ap2l-1-mxsfxcv53fgv.jpg",
+      "assets/produtos/franca-2000-retro-ap2l-2-mxsfxcv5p6mo.jpg",
+      "assets/produtos/franca-2000-retro-ap2l-3-mxsfxcv5vmhg.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797565019699
+  },
+  {
+    "id": "nigeria-1996-retro-lzgc",
+    "team": "NIGÉRIA",
+    "season": "1996",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/nigeria-1996-retro-lzgc-0-mxsfxcv50jbp.jpg",
+      "assets/produtos/nigeria-1996-retro-lzgc-1-mxsfxcv5ikoz.jpg",
+      "assets/produtos/nigeria-1996-retro-lzgc-2-mxsfxcv5cb9a.jpg",
+      "assets/produtos/nigeria-1996-retro-lzgc-3-mxsfxcv50c1o.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797564908980
+  },
+  {
+    "id": "barcelona-2016-17-retro-v382",
+    "team": "Barcelona",
+    "season": "2016/17",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/barcelona-2016-17-retro-v382-0-mxsfxcv58wo1.jpg",
+      "assets/produtos/barcelona-2016-17-retro-v382-1-mxsfxcv5unix.jpg",
+      "assets/produtos/barcelona-2016-17-retro-v382-2-mxsfxcv54mse.jpg",
+      "assets/produtos/barcelona-2016-17-retro-v382-3-mxsfxcv5qqvh.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797564825880
+  },
+  {
+    "id": "barcelona-2015-16-retro-4fiq",
+    "team": "Barcelona",
+    "season": "2015/16",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/barcelona-2015-16-retro-4fiq-0-mxsfxcv5ucef.jpg",
+      "assets/produtos/barcelona-2015-16-retro-4fiq-1-mxsfxcv5ns31.jpg",
+      "assets/produtos/barcelona-2015-16-retro-4fiq-2-mxsfxcv5o37a.jpg",
+      "assets/produtos/barcelona-2015-16-retro-4fiq-3-mxsfxcv523uk.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797564765763
+  },
   {
     "id": "barcelona-2011-retro-w7mm",
     "team": "Barcelona",
