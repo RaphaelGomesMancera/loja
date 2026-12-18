@@ -1,5 +1,136 @@
-/* Exportado em 18/12/2026, 01:24:27 */
+/* Exportado em 18/12/2026, 01:33:45 */
 window.MB_PRODUCTS = [
+  {
+    "id": "colombia-2003-retro-63jo",
+    "team": "Colômbia",
+    "season": "2003",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/colombia-2003-retro-63jo-0-mxsht81jlx56.jpg",
+      "assets/produtos/colombia-2003-retro-63jo-1-mxsht81jobtp.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797568387216
+  },
+  {
+    "id": "nigeria-1994-retro-nm7e",
+    "team": "NIGÉRIA",
+    "season": "1994",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/nigeria-1994-retro-nm7e-0-mxsht81jdh0z.jpg",
+      "assets/produtos/nigeria-1994-retro-nm7e-1-mxsht81jhenq.jpg",
+      "assets/produtos/nigeria-1994-retro-nm7e-2-mxsht81jngyl.jpg",
+      "assets/produtos/nigeria-1994-retro-nm7e-3-mxsht81j0cyn.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797568255720
+  },
+  {
+    "id": "camaroes-1998-retro-497q",
+    "team": "CAMARÕES",
+    "season": "1998",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/camaroes-1998-retro-497q-0-mxsht81j34nd.jpg",
+      "assets/produtos/camaroes-1998-retro-497q-1-mxsht81j8wwg.jpg",
+      "assets/produtos/camaroes-1998-retro-497q-2-mxsht81jm87o.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797568103869
+  },
+  {
+    "id": "colo-colo-1991-retro-qmlc",
+    "team": "Colo-Colo",
+    "season": "1991",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/colo-colo-1991-retro-qmlc-0-mxsht81jhr8c.jpg",
+      "assets/produtos/colo-colo-1991-retro-qmlc-1-mxsht81jnw4t.jpg",
+      "assets/produtos/colo-colo-1991-retro-qmlc-2-mxsht81j9xlc.jpg",
+      "assets/produtos/colo-colo-1991-retro-qmlc-3-mxsht81jh96l.jpg",
+      "assets/produtos/colo-colo-1991-retro-qmlc-4-mxsht81j27md.jpg",
+      "assets/produtos/colo-colo-1991-retro-qmlc-5-mxsht81jij5z.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797568027707
+  },
   {
     "id": "sao-paulo-2006-retro-trsk",
     "team": "São Paulo",
