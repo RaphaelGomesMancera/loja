@@ -1,5 +1,324 @@
-/* Exportado em 18/12/2026, 01:33:45 */
+/* Exportado em 18/12/2026, 02:06:34 */
 window.MB_PRODUCTS = [
+  {
+    "id": "as-roma-2014-2015-retro-zcsr",
+    "team": "AS ROMA",
+    "season": "2014/2015",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/as-roma-2014-2015-retro-zcsr-0-mxsiyizbzb9o.jpg",
+      "assets/produtos/as-roma-2014-2015-retro-zcsr-1-mxsiyizbc717.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797570310937
+  },
+  {
+    "id": "roma-1999-00-retro-pmug",
+    "team": "As Roma",
+    "season": "1999/00",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/roma-1999-00-retro-pmug-0-mxsiyizb3i83.jpg",
+      "assets/produtos/roma-1999-00-retro-pmug-1-mxsiyizct5jz.jpg",
+      "assets/produtos/roma-1999-00-retro-pmug-2-mxsiyizcdxc7.jpg",
+      "assets/produtos/roma-1999-00-retro-pmug-3-mxsiyizc6lxy.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797570251018
+  },
+  {
+    "id": "inter-de-milao-2004-05-retro-by2u",
+    "team": "Inter de Milão",
+    "season": "2004/05",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/inter-de-milao-2004-05-retro-by2u-0-mxsiyizc8abn.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797570210315
+  },
+  {
+    "id": "milan-1996-1997-retro-unpb",
+    "team": "Milan",
+    "season": "1996/1997",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/milan-1996-1997-retro-unpb-0-mxsiyizcwbym.jpg",
+      "assets/produtos/milan-1996-1997-retro-unpb-1-mxsiyizc6z18.jpg",
+      "assets/produtos/milan-1996-1997-retro-unpb-2-mxsiyizc7fwu.jpg",
+      "assets/produtos/milan-1996-1997-retro-unpb-3-mxsiyizc6mdn.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797570148006
+  },
+  {
+    "id": "arsenal-2001-02-retro-e9ui",
+    "team": "Arsenal",
+    "season": "2001/02",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/arsenal-2001-02-retro-e9ui-0-mxsiyizcdu8d.jpg",
+      "assets/produtos/arsenal-2001-02-retro-e9ui-1-mxsiyizc55cu.jpg",
+      "assets/produtos/arsenal-2001-02-retro-e9ui-2-mxsiyizcilj9.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797570063595
+  },
+  {
+    "id": "liverpool-1995-retro-owjw",
+    "team": "Liverpool",
+    "season": "1995",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/liverpool-1995-retro-owjw-0-mxsiyizcx6wm.jpg",
+      "assets/produtos/liverpool-1995-retro-owjw-1-mxsiyizcag1d.jpg",
+      "assets/produtos/liverpool-1995-retro-owjw-2-mxsiyizcrtyw.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797569997743
+  },
+  {
+    "id": "blackburn-1995-96-retro-lrsh",
+    "team": "BLACKBURN",
+    "season": "1995/96",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/blackburn-1995-96-retro-lrsh-0-mxsiyizc7hpm.jpg",
+      "assets/produtos/blackburn-1995-96-retro-lrsh-1-mxsiyizcsvlr.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797569422183
+  },
+  {
+    "id": "manchester-united-1999-00-retro-fmgo",
+    "team": "Manchester United",
+    "season": "1999/00",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/manchester-united-1999-00-retro-fmgo-0-mxsiyizccl65.jpg",
+      "assets/produtos/manchester-united-1999-00-retro-fmgo-1-mxsiyizclyrg.jpg",
+      "assets/produtos/manchester-united-1999-00-retro-fmgo-2-mxsiyizc3mwn.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797568914174
+  },
+  {
+    "id": "italia-1994-retro-zyuv",
+    "team": "Itália",
+    "season": "1994",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/italia-1994-retro-zyuv-0-mxsiyizcu62b.jpg",
+      "assets/produtos/italia-1994-retro-zyuv-1-mxsiyizcul20.jpg",
+      "assets/produtos/italia-1994-retro-zyuv-2-mxsiyizcehbl.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797568574716
+  },
+  {
+    "id": "croacia-1998-retro-xd17",
+    "team": "Croácia",
+    "season": "1998",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.88,
+    "images": [
+      "assets/produtos/croacia-1998-retro-xd17-0-mxsiyizcmb19.jpg",
+      "assets/produtos/croacia-1998-retro-xd17-1-mxsiyizc6vti.jpg",
+      "assets/produtos/croacia-1998-retro-xd17-2-mxsiyizcazkb.jpg",
+      "assets/produtos/croacia-1998-retro-xd17-3-mxsiyizcp5e8.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797568485368
+  },
   {
     "id": "colombia-2003-retro-63jo",
     "team": "Colômbia",
@@ -79,9 +398,9 @@ window.MB_PRODUCTS = [
     ],
     "price": 139.9,
     "images": [
-      "assets/produtos/camaroes-1998-retro-497q-0-mxsht81j34nd.jpg",
-      "assets/produtos/camaroes-1998-retro-497q-1-mxsht81j8wwg.jpg",
-      "assets/produtos/camaroes-1998-retro-497q-2-mxsht81jm87o.jpg"
+      "assets/produtos/camaroes-1998-retro-497q-0-mxsiyizcyp7l.jpg",
+      "assets/produtos/camaroes-1998-retro-497q-1-mxsiyizcrt1s.jpg",
+      "assets/produtos/camaroes-1998-retro-497q-2-mxsiyizcru0r.jpg"
     ],
     "art": {
       "c1": "#2a2b30",
@@ -111,12 +430,11 @@ window.MB_PRODUCTS = [
     ],
     "price": 139.9,
     "images": [
-      "assets/produtos/colo-colo-1991-retro-qmlc-0-mxsht81jhr8c.jpg",
-      "assets/produtos/colo-colo-1991-retro-qmlc-1-mxsht81jnw4t.jpg",
-      "assets/produtos/colo-colo-1991-retro-qmlc-2-mxsht81j9xlc.jpg",
-      "assets/produtos/colo-colo-1991-retro-qmlc-3-mxsht81jh96l.jpg",
-      "assets/produtos/colo-colo-1991-retro-qmlc-4-mxsht81j27md.jpg",
-      "assets/produtos/colo-colo-1991-retro-qmlc-5-mxsht81jij5z.jpg"
+      "assets/produtos/colo-colo-1991-retro-qmlc-0-mxsiyizcymdp.jpg",
+      "assets/produtos/colo-colo-1991-retro-qmlc-1-mxsiyizcb24y.jpg",
+      "assets/produtos/colo-colo-1991-retro-qmlc-2-mxsiyizcleuv.jpg",
+      "assets/produtos/colo-colo-1991-retro-qmlc-3-mxsiyizcquwp.jpg",
+      "assets/produtos/colo-colo-1991-retro-qmlc-4-mxsiyizcbkmq.jpg"
     ],
     "art": {
       "c1": "#2a2b30",
