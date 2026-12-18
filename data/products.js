@@ -1,5 +1,199 @@
-/* Exportado em 18/12/2026, 00:55:56 */
+/* Exportado em 18/12/2026, 01:08:07 */
 window.MB_PRODUCTS = [
+  {
+    "id": "japao-1998-retro-n985",
+    "team": "Japão",
+    "season": "1998",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/japao-1998-retro-n985-0-mxsgw187f6yz.jpg",
+      "assets/produtos/japao-1998-retro-n985-1-mxsgw187iz62.jpg",
+      "assets/produtos/japao-1998-retro-n985-2-mxsgw187nior.jpg",
+      "assets/produtos/japao-1998-retro-n985-3-mxsgw1871m0r.jpg",
+      "assets/produtos/japao-1998-retro-n985-4-mxsgw187e8m1.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797566841780
+  },
+  {
+    "id": "holanda-2004-retro-enhd",
+    "team": "Holanda",
+    "season": "2004",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/holanda-2004-retro-enhd-0-mxsgw1876jw1.jpg",
+      "assets/produtos/holanda-2004-retro-enhd-1-mxsgw187ot4q.jpg",
+      "assets/produtos/holanda-2004-retro-enhd-2-mxsgw187j60y.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "total 90",
+    "description": "",
+    "createdAt": 1797566788738
+  },
+  {
+    "id": "nigeria-1998-retro-rp12",
+    "team": "NIGÉRIA",
+    "season": "1998",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/nigeria-1998-retro-rp12-0-mxsgw187g0ry.jpg",
+      "assets/produtos/nigeria-1998-retro-rp12-1-mxsgw187p2uz.jpg",
+      "assets/produtos/nigeria-1998-retro-rp12-2-mxsgw187jv6e.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797566646026
+  },
+  {
+    "id": "barcelona-2007-08-retro-32c7",
+    "team": "Barcelona",
+    "season": "2007/08",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/barcelona-2007-08-retro-32c7-0-mxsgw187qlfy.jpg",
+      "assets/produtos/barcelona-2007-08-retro-32c7-1-mxsgw1878nwa.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797566543692
+  },
+  {
+    "id": "real-madrid-2003-04-retro-eddv",
+    "team": "Real Madrid",
+    "season": "2003/04",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/real-madrid-2003-04-retro-eddv-0-mxsgw187gyxo.jpg",
+      "assets/produtos/real-madrid-2003-04-retro-eddv-1-mxsgw187u2qq.jpg",
+      "assets/produtos/real-madrid-2003-04-retro-eddv-2-mxsgw187gzqj.jpg",
+      "assets/produtos/real-madrid-2003-04-retro-eddv-3-mxsgw187tsc1.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797566443523
+  },
+  {
+    "id": "valencia-2006-07-retro-xq9i",
+    "team": "Valencia",
+    "season": "2006/07",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/valencia-2006-07-retro-xq9i-0-mxsgw187teb7.jpg",
+      "assets/produtos/valencia-2006-07-retro-xq9i-1-mxsgw1874y4y.jpg",
+      "assets/produtos/valencia-2006-07-retro-xq9i-2-mxsgw187pagn.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797566250747
+  },
   {
     "id": "real-madrid-2005-06-retro-gls7",
     "team": "Real Madrid",
