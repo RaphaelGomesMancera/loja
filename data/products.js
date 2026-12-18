@@ -1,5 +1,165 @@
-/* Exportado em 18/12/2026, 00:14:37 */
+/* Exportado em 18/12/2026, 00:30:39 */
 window.MB_PRODUCTS = [
+  {
+    "id": "barcelona-2011-retro-w7mm",
+    "team": "Barcelona",
+    "season": "2011",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/barcelona-2011-retro-w7mm-0-mxsfk0awucdj.jpg",
+      "assets/produtos/barcelona-2011-retro-w7mm-1-mxsfk0awlapo.jpg",
+      "assets/produtos/barcelona-2011-retro-w7mm-2-mxsfk0awpwf6.jpg",
+      "assets/produtos/barcelona-2011-retro-w7mm-3-mxsfk0awrox9.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797564601391
+  },
+  {
+    "id": "barcelona-2003-04-retro-a8uu",
+    "team": "Barcelona",
+    "season": "2003/04",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/barcelona-2003-04-retro-a8uu-0-mxsfk0awhmah.jpg",
+      "assets/produtos/barcelona-2003-04-retro-a8uu-1-mxsfk0aw8f4z.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797564526865
+  },
+  {
+    "id": "barcelona-2019-20-retro-fzca",
+    "team": "Barcelona",
+    "season": "2019/20",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.87,
+    "images": [
+      "assets/produtos/barcelona-2019-20-retro-fzca-0-mxsfk0awakf6.jpg",
+      "assets/produtos/barcelona-2019-20-retro-fzca-1-mxsfk0awgwuq.jpg",
+      "assets/produtos/barcelona-2019-20-retro-fzca-2-mxsfk0aws3l5.jpg",
+      "assets/produtos/barcelona-2019-20-retro-fzca-3-mxsfk0aw5fc8.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797564439180
+  },
+  {
+    "id": "sao-paulo-2000-retro-v4v6",
+    "team": "São Paulo",
+    "season": "2000",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/sao-paulo-2000-retro-v4v6-0-mxsfk0axft2t.jpg",
+      "assets/produtos/sao-paulo-2000-retro-v4v6-1-mxsfk0axijlm.jpg",
+      "assets/produtos/sao-paulo-2000-retro-v4v6-2-mxsfk0ax5vam.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797564327297
+  },
+  {
+    "id": "sao-paulo-2000-retro-sxn6",
+    "team": "São Paulo",
+    "season": "2000",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/sao-paulo-2000-retro-sxn6-0-mxsfk0ax21g6.jpg",
+      "assets/produtos/sao-paulo-2000-retro-sxn6-1-mxsfk0axp5x3.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797564276626
+  },
   {
     "id": "fiorentina-1998-99-retro-kxyu",
     "team": "Fiorentina",
