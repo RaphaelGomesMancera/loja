@@ -1,5 +1,352 @@
-/* Exportado em 16/12/2026, 20:31:35 */
+/* Exportado em 18/12/2026, 00:14:37 */
 window.MB_PRODUCTS = [
+  {
+    "id": "fiorentina-1998-99-retro-kxyu",
+    "team": "Fiorentina",
+    "season": "1998/99",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/fiorentina-1998-99-retro-kxyu-0-mxseyyc15b0t.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797533879168
+  },
+  {
+    "id": "arsenal-2005-06-retro-cqkp",
+    "team": "Arsenal",
+    "season": "2005/06",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/arsenal-2005-06-retro-cqkp-0-mxseyyc1kcyg.jpg",
+      "assets/produtos/arsenal-2005-06-retro-cqkp-1-mxseyyc1dvvz.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797533798763
+  },
+  {
+    "id": "corinthians-1999-retro-huzl",
+    "team": "Corinthians",
+    "season": "1999",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/corinthians-1999-retro-huzl-0-mxseyyc1oliv.jpg",
+      "assets/produtos/corinthians-1999-retro-huzl-1-mxseyyc165gy.jpg",
+      "assets/produtos/corinthians-1999-retro-huzl-2-mxseyyc196s8.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797533760837
+  },
+  {
+    "id": "newcastle-united-1997-retro-6tfn",
+    "team": "Newcastle united",
+    "season": "1997",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/newcastle-united-1997-retro-6tfn-0-mxseyyc18qz5.jpg",
+      "assets/produtos/newcastle-united-1997-retro-6tfn-1-mxseyyc1fadr.jpg",
+      "assets/produtos/newcastle-united-1997-retro-6tfn-2-mxseyyc1uo18.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797533695442
+  },
+  {
+    "id": "boca-juniors-2000-retro-fuab",
+    "team": "Boca Juniors",
+    "season": "2000",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/boca-juniors-2000-retro-fuab-0-mxseyyc16i2l.jpg",
+      "assets/produtos/boca-juniors-2000-retro-fuab-1-mxseyyc1tqdc.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797533572445
+  },
+  {
+    "id": "corinthians-1999-retro-r86p",
+    "team": "Corinthians",
+    "season": "1999",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/corinthians-1999-retro-r86p-0-mxseyyc1wlwz.jpg",
+      "assets/produtos/corinthians-1999-retro-r86p-1-mxseyyc1e75v.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797533171244
+  },
+  {
+    "id": "vasco-2000-retro-q3cm",
+    "team": "Vasco",
+    "season": "2000",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/vasco-2000-retro-q3cm-0-mxseyyc1b4jw.jpg",
+      "assets/produtos/vasco-2000-retro-q3cm-1-mxseyyc1lmwi.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797533081074
+  },
+  {
+    "id": "marrocos-1998-retro-424q",
+    "team": "Marrocos",
+    "season": "1998",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/marrocos-1998-retro-424q-0-mxseyyc1pnhq.jpg",
+      "assets/produtos/marrocos-1998-retro-424q-1-mxseyyc1wgrk.jpg",
+      "assets/produtos/marrocos-1998-retro-424q-2-mxseyyc147k0.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797533012644
+  },
+  {
+    "id": "flamengo-2009-retro-a7e9",
+    "team": "Flamengo",
+    "season": "2009",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/flamengo-2009-retro-a7e9-0-mxseyyc1yz5z.jpg",
+      "assets/produtos/flamengo-2009-retro-a7e9-1-mxseyyc1y6jv.jpg",
+      "assets/produtos/flamengo-2009-retro-a7e9-2-mxseyyc15wli.jpg",
+      "assets/produtos/flamengo-2009-retro-a7e9-3-mxseyyc1vlsd.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797532898456
+  },
+  {
+    "id": "palmeiras-1994-retro-rtk5",
+    "team": "Palmeiras",
+    "season": "1994",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/palmeiras-1994-retro-rtk5-0-mxseyyc1so35.jpg",
+      "assets/produtos/palmeiras-1994-retro-rtk5-1-mxseyyc1nhb0.jpg",
+      "assets/produtos/palmeiras-1994-retro-rtk5-2-mxseyyc10z0u.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797532849492
+  },
+  {
+    "id": "santos-2012-retro-8n21",
+    "team": "Santos",
+    "season": "2012",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/santos-2012-retro-8n21-0-mxseyyc1edkk.jpg",
+      "assets/produtos/santos-2012-retro-8n21-1-mxseyyc1q3oj.jpg",
+      "assets/produtos/santos-2012-retro-8n21-2-mxseyyc1a722.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797532778647
+  },
   {
     "id": "mexico-2026-titular-ne5b",
     "team": "México",
