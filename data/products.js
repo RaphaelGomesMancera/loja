@@ -1,5 +1,322 @@
-/* Exportado em 18/12/2026, 00:41:13 */
+/* Exportado em 18/12/2026, 00:55:56 */
 window.MB_PRODUCTS = [
+  {
+    "id": "real-madrid-2005-06-retro-gls7",
+    "team": "Real Madrid",
+    "season": "2005/06",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/real-madrid-2005-06-retro-gls7-0-mxsgg3wzog2r.jpg",
+      "assets/produtos/real-madrid-2005-06-retro-gls7-1-mxsgg3wzasi9.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797566099677
+  },
+  {
+    "id": "rayo-vallecano-2001-retro-wt9s",
+    "team": "rayo vallecano",
+    "season": "2001",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/rayo-vallecano-2001-retro-wt9s-0-mxsgg3wze8ig.jpg",
+      "assets/produtos/rayo-vallecano-2001-retro-wt9s-1-mxsgg3wz3tvj.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797566014003
+  },
+  {
+    "id": "real-madrid-2015-16-retro-5j9t",
+    "team": "Real Madrid",
+    "season": "2015/16",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/real-madrid-2015-16-retro-5j9t-0-mxsgg3wzlfhn.jpg",
+      "assets/produtos/real-madrid-2015-16-retro-5j9t-1-mxsgg3wz19tu.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797565960099
+  },
+  {
+    "id": "deportivo-la-coruna-1994-95-retro-4pm0",
+    "team": "deportivo la coruña",
+    "season": "1994/95",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/deportivo-la-coruna-1994-95-retro-4pm0-0-mxsgg3wzgkwl.jpg",
+      "assets/produtos/deportivo-la-coruna-1994-95-retro-4pm0-1-mxsgg3wzjol7.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797565877516
+  },
+  {
+    "id": "olympique-de-marseille-1999-retro-92bl",
+    "team": "Olympique de Marseille",
+    "season": "1999",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/olympique-de-marseille-1999-retro-92bl-0-mxsgg3wzd0b7.jpg",
+      "assets/produtos/olympique-de-marseille-1999-retro-92bl-1-mxsgg3wz0mkr.jpg",
+      "assets/produtos/olympique-de-marseille-1999-retro-92bl-2-mxsgg3wz2vfg.jpg",
+      "assets/produtos/olympique-de-marseille-1999-retro-92bl-3-mxsgg3wzslno.jpg",
+      "assets/produtos/olympique-de-marseille-1999-retro-92bl-4-mxsgg3wzbake.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797565806767
+  },
+  {
+    "id": "schalke-04-2010-11-retro-29jz",
+    "team": "Schalke 04",
+    "season": "2010/11",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/schalke-04-2010-11-retro-29jz-0-mxsgg3wzcl0p.jpg",
+      "assets/produtos/schalke-04-2010-11-retro-29jz-1-mxsgg3wz4a4x.jpg",
+      "assets/produtos/schalke-04-2010-11-retro-29jz-2-mxsgg3wznd64.jpg",
+      "assets/produtos/schalke-04-2010-11-retro-29jz-3-mxsgg3wzv149.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797565694045
+  },
+  {
+    "id": "bayern-munchen-1998-retro-rgqv",
+    "team": "Bayern munchen",
+    "season": "1998",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/bayern-munchen-1998-retro-rgqv-0-mxsgg3wzndut.jpg",
+      "assets/produtos/bayern-munchen-1998-retro-rgqv-1-mxsgg3wz564t.jpg",
+      "assets/produtos/bayern-munchen-1998-retro-rgqv-2-mxsgg3wze5e7.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797565601626
+  },
+  {
+    "id": "porto-2003-04-retro-3ypo",
+    "team": "Porto",
+    "season": "2003/04",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/porto-2003-04-retro-3ypo-0-mxsgg3wzn5tq.jpg",
+      "assets/produtos/porto-2003-04-retro-3ypo-1-mxsgg3wz5hgq.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797565498560
+  },
+  {
+    "id": "borussia-dortmund-2012-13-retro-mihc",
+    "team": "Borussia Dortmund",
+    "season": "2012/13",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/borussia-dortmund-2012-13-retro-mihc-0-mxsgg3wzy2az.jpg",
+      "assets/produtos/borussia-dortmund-2012-13-retro-mihc-1-mxsgg3wzys54.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797565454974
+  },
+  {
+    "id": "franca-2006-retro-nutp",
+    "team": "França",
+    "season": "2006",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/franca-2006-retro-nutp-0-mxsgg3wzzicq.jpg",
+      "assets/produtos/franca-2006-retro-nutp-1-mxsgg3wz1vei.jpg",
+      "assets/produtos/franca-2006-retro-nutp-2-mxsgg3wztxrh.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797565379288
+  },
   {
     "id": "sporting-portugal-2002-03-retro-rjhh",
     "team": "Sporting (Portugal)",
