@@ -1,5 +1,258 @@
-/* Exportado em 18/12/2026, 01:08:07 */
+/* Exportado em 18/12/2026, 01:24:27 */
 window.MB_PRODUCTS = [
+  {
+    "id": "sao-paulo-2006-retro-trsk",
+    "team": "São Paulo",
+    "season": "2006",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/sao-paulo-2006-retro-trsk-0-mxshgwfqu82x.jpg",
+      "assets/produtos/sao-paulo-2006-retro-trsk-1-mxshgwfqqye9.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797567817600
+  },
+  {
+    "id": "bayern-munchen-2007-08-retro-1xre",
+    "team": "Bayern munchen",
+    "season": "2007/08",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/bayern-munchen-2007-08-retro-1xre-0-mxshgwfqecti.jpg",
+      "assets/produtos/bayern-munchen-2007-08-retro-1xre-1-mxshgwfqaiwi.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797567653043
+  },
+  {
+    "id": "franca-2006-retro-lwpx",
+    "team": "França",
+    "season": "2006",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/franca-2006-retro-lwpx-0-mxshgwfqfvo9.jpg",
+      "assets/produtos/franca-2006-retro-lwpx-1-mxshgwfqm5lk.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797567505384
+  },
+  {
+    "id": "psg-1998-99-retro-m2e3",
+    "team": "PSG",
+    "season": "1998/99",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/psg-1998-99-retro-m2e3-0-mxshgwfqvxlv.jpg",
+      "assets/produtos/psg-1998-99-retro-m2e3-1-mxshgwfqy19u.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797567373080
+  },
+  {
+    "id": "franca-2018-retro-i6gx",
+    "team": "França",
+    "season": "2018",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/franca-2018-retro-i6gx-0-mxshgwfqwgjl.jpg",
+      "assets/produtos/franca-2018-retro-i6gx-1-mxshgwfqgxvc.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Campeã do Mundo 2018",
+    "description": "",
+    "createdAt": 1797567133584
+  },
+  {
+    "id": "nigeria-1996-retro-rb05",
+    "team": "NIGÉRIA",
+    "season": "1996",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/nigeria-1996-retro-rb05-0-mxshgwfqlxvz.jpg",
+      "assets/produtos/nigeria-1996-retro-rb05-1-mxshgwfq5qx0.jpg",
+      "assets/produtos/nigeria-1996-retro-rb05-2-mxshgwfqc8id.jpg",
+      "assets/produtos/nigeria-1996-retro-rb05-3-mxshgwfqkbt3.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797567084041
+  },
+  {
+    "id": "portugal-2004-retro-gbfa",
+    "team": "Portugal",
+    "season": "2004",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/portugal-2004-retro-gbfa-0-mxshgwfqwyp9.jpg",
+      "assets/produtos/portugal-2004-retro-gbfa-1-mxshgwfqjc5n.jpg",
+      "assets/produtos/portugal-2004-retro-gbfa-2-mxshgwfqsbbq.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797567028253
+  },
+  {
+    "id": "mexico-1995-retro-4xmt",
+    "team": "México",
+    "season": "1995",
+    "model": "Retrô",
+    "category": "retros",
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "price": 139.9,
+    "images": [
+      "assets/produtos/mexico-1995-retro-4xmt-0-mxshgwfqhfq3.jpg",
+      "assets/produtos/mexico-1995-retro-4xmt-1-mxshgwfq0v7i.jpg",
+      "assets/produtos/mexico-1995-retro-4xmt-2-mxshgwfqi1ed.jpg",
+      "assets/produtos/mexico-1995-retro-4xmt-3-mxshgwfqe7ww.jpg"
+    ],
+    "art": {
+      "c1": "#2a2b30",
+      "c2": "#c9a24b",
+      "c3": "#111111",
+      "pattern": "solid"
+    },
+    "active": true,
+    "soldOut": false,
+    "featured": false,
+    "badge": "Retrô",
+    "description": "",
+    "createdAt": 1797566968506
+  },
   {
     "id": "japao-1998-retro-n985",
     "team": "Japão",
@@ -402,7 +655,8 @@ window.MB_PRODUCTS = [
     "images": [
       "assets/produtos/bayern-munchen-1998-retro-rgqv-0-mxsgg3wzndut.jpg",
       "assets/produtos/bayern-munchen-1998-retro-rgqv-1-mxsgg3wz564t.jpg",
-      "assets/produtos/bayern-munchen-1998-retro-rgqv-2-mxsgg3wze5e7.jpg"
+      "assets/produtos/bayern-munchen-1998-retro-rgqv-2-mxsgg3wze5e7.jpg",
+      "assets/produtos/bayern-munchen-1998-retro-rgqv-3-mxshgwfqdoy8.jpg"
     ],
     "art": {
       "c1": "#2a2b30",
@@ -821,7 +1075,8 @@ window.MB_PRODUCTS = [
     "images": [
       "assets/produtos/sao-paulo-2000-retro-v4v6-0-mxsfk0axft2t.jpg",
       "assets/produtos/sao-paulo-2000-retro-v4v6-1-mxsfk0axijlm.jpg",
-      "assets/produtos/sao-paulo-2000-retro-v4v6-2-mxsfk0ax5vam.jpg"
+      "assets/produtos/sao-paulo-2000-retro-v4v6-2-mxsfk0ax5vam.jpg",
+      "assets/produtos/sao-paulo-2000-retro-v4v6-3-mxshgwfqd43w.jpg"
     ],
     "art": {
       "c1": "#2a2b30",
