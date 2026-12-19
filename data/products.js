@@ -1,4 +1,4 @@
-/* Exportado em 18/12/2026, 02:06:34 */
+/* Exportado em 19/12/2026, 12:17:05 */
 window.MB_PRODUCTS = [
   {
     "id": "as-roma-2014-2015-retro-zcsr",
@@ -3573,7 +3573,7 @@ window.MB_PRODUCTS = [
       "GG",
       "G1"
     ],
-    "price": 109.9,
+    "price": 149.9,
     "images": [
       "assets/produtos/palmeiras-2026-27-terceira-8uz8-0-mxqhuku5f48z.jpg",
       "assets/produtos/palmeiras-2026-27-terceira-8uz8-1-mxqhuku5mk0k.jpg",
