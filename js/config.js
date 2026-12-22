@@ -38,10 +38,44 @@ MB.config = {
     { id: 'brasileiros', nome: 'Times Brasileiros', curto: 'Brasileiros', desc: 'Os maiores clubes do Brasil, do Sul ao Nordeste.' },
     { id: 'selecoes',    nome: 'Seleções',          curto: 'Seleções',    desc: 'Vista a camisa da sua seleção favorita.' },
     { id: 'retros',      nome: 'Retrôs',            curto: 'Retrôs',      desc: 'Camisas que marcaram época e viraram lenda.' },
-    { id: 'europeias',   nome: 'Europeias',         curto: 'Europeias',   desc: 'Os gigantes do futebol europeu.' }
+    { id: 'europeias',   nome: 'Europeias',         curto: 'Europeias',   desc: 'Os gigantes do futebol europeu.' },
+    { id: 'regatas',     nome: 'Regatas',           curto: 'Regatas',     desc: 'Camisas regata para o calor do futebol.' }
   ],
+  // Para quem é a camisa (cadastrado no painel). Cada público tem seus tamanhos.
+  publicos: [
+    { id: 'masculino', nome: 'Masculino', desc: 'Camisas masculinas, do P ao G1.' },
+    { id: 'feminino',  nome: 'Feminino',  desc: 'Camisas femininas (baby look), do PP ao GG.' },
+    { id: 'infantil',  nome: 'Infantil',  desc: 'Camisas infantis, dos 2 aos 16 anos.' }
+  ],
+  tamanhosPublico: {
+    masculino: ['P', 'M', 'G', 'GG', 'G1'],
+    feminino:  ['PP', 'P', 'M', 'G', 'GG'],
+    infantil:  ['2', '4', '6', '8', '10', '12', '14', '16']
+  },
+
+  // Personalização (valores por camisa)
+  personalizacao: { nomeNumero: 60, patch: 25, estampaAPartir: 40 },
+  // Sugestões de estampas (fotos em assets/estampas). Sem preço: o valor é combinado no WhatsApp.
+  estampas: [
+    { img: 'assets/estampas/assaltantes-vermelho.jpg', titulo: 'Assaltantes — vermelho' },
+    { img: 'assets/estampas/assaltantes-amarelo.jpg',  titulo: 'Assaltantes — amarelo' },
+    { img: 'assets/estampas/assaltantes-azul.jpg',     titulo: 'Assaltantes — azul' },
+    { img: 'assets/estampas/assaltantes-brasil.jpg',   titulo: 'Assaltantes — Brasil' },
+    { img: 'assets/estampas/penta-do-brasil.jpg',      titulo: 'Penta do Brasil' },
+    { img: 'assets/estampas/coringa-trofeus.jpg',      titulo: 'Coringa e troféus' },
+    { img: 'assets/estampas/mascaras.jpg',             titulo: 'Máscaras — chora agora, ri depois' },
+    { img: 'assets/estampas/palhaco.jpg',              titulo: 'Palhaço — chora agora, ri depois' },
+    { img: 'assets/estampas/galo-00.jpg',              titulo: 'Galo 00' },
+    { img: 'assets/estampas/sao-jorge.jpg',            titulo: 'São Jorge' },
+    { img: 'assets/estampas/quadro-nome-numero.jpg',   titulo: 'Quadro: nome + número com fotos' },
+    { img: 'assets/estampas/nome-numero-fotos-1.jpg',  titulo: 'Nome + número com fotos' },
+    { img: 'assets/estampas/nome-numero-fotos-2.jpg',  titulo: 'Nome + número com fotos' },
+    { img: 'assets/estampas/nome-numero-fotos-3.jpg',  titulo: 'Número com foto e assinatura' }
+  ],
+  patchesFoto: 'assets/patches/patches-disponiveis.jpg',
+
   // Se quiser usar uma foto própria em cada categoria, coloque o caminho aqui. Ex.: 'assets/cat-retros.jpg'
-  imagensCategoria: { brasileiros: '', selecoes: '', retros: '', europeias: '' },
+  imagensCategoria: { brasileiros: '', selecoes: '', retros: '', europeias: '', regatas: '' },
 
   /* ---------- PAINEL ADMIN COMPARTILHADO (Supabase – gratuito) ----------
      Deixe vazio para usar o "modo local" (alterações só no seu navegador).

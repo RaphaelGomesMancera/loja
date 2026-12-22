@@ -12,7 +12,8 @@
   function notify() { subs.forEach(function (f) { f(); }); }
   function sortP(a) { return a.slice().sort(function (x, y) { return (y.createdAt || 0) - (x.createdAt || 0); }); }
   function norm(p) {
-    p.sizes = Array.isArray(p.sizes) && p.sizes.length ? p.sizes : MB.config.tamanhos.slice();
+    p.publico = p.publico || 'masculino';
+    p.sizes = Array.isArray(p.sizes) && p.sizes.length ? p.sizes : (MB.config.tamanhosPublico[p.publico] || MB.config.tamanhos).slice();
     p.images = Array.isArray(p.images) ? p.images : [];
     p.price = Number(p.price) || MB.config.precoBase;
     p.art = p.art || { c1: '#2a2b30', c2: '#c9a24b', pattern: 'solid' };
@@ -140,6 +141,14 @@
         img.src = url;
       });
     },
+    compressLogo: function (file, max) {
+      return new Promise(function (ok, no) {
+        var img = new Image(), url = URL.createObjectURL(file);
+        img.onload = function () { var r = Math.min(1, max / Math.max(img.width, img.height)), c = document.createElement('canvas'); c.width = Math.round(img.width * r); c.height = Math.round(img.height * r); c.getContext('2d').drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url); ok(c.toDataURL('image/png')); };
+        img.onerror = function () { no(new Error('Arquivo de imagem inválido.')); };
+        img.src = url;
+      });
+    },
     uploadImage: function (file) {
       return S.compress(file, remote ? 1100 : 800, remote ? 0.86 : 0.72).then(function (blob) {
         if (!remote) return new Promise(function (ok) { var fr = new FileReader(); fr.onload = function () { ok(fr.result); }; fr.readAsDataURL(blob); });
@@ -150,11 +159,29 @@
       });
     },
     replaceLocal: function (list) { products = sortP(list.map(norm)); write(LOCAL, products); write(DIRTY, []); write(DELETED, []); write(LASTPUB, Date.now()); notify(); },
-    discardLocal: function () { try { [LOCAL, DIRTY, DELETED, LASTPUB].forEach(function (k) { localStorage.removeItem(k); }); } catch (e) {} },
+    discardLocal: function () { try { [LOCAL, DIRTY, DELETED, LASTPUB, 'mb_teams_edits_v1', 'mb_teams_pub_v1'].forEach(function (k) { localStorage.removeItem(k); }); } catch (e) {} },
     pending: function () { return { dirty: read(DIRTY) || [], deleted: read(DELETED) || [] }; },
     exportFile: function (list) {
       var clean = (list || products).map(function (p) { return p; });
       return '/* Exportado em ' + new Date().toLocaleString('pt-BR') + ' */\nwindow.MB_PRODUCTS = ' + JSON.stringify(clean, null, 2) + ';\n';
     }
+  };
+
+  /* ---------- Páginas dos times: nome completo, frase e escudo ---------- */
+  var T_EDITS = 'mb_teams_edits_v1', T_PUB = 'mb_teams_pub_v1';
+  MB.teams = {
+    seed: function () { return window.MB_TEAMS || {}; },
+    base: function () { var p = read(T_PUB); return p && p.map && Date.now() < p.until ? p.map : MB.teams.seed(); },
+    edits: function () { return read(T_EDITS) || {}; },
+    all: function () { var m = {}, b = MB.teams.base(), e = MB.teams.edits(), k; for (k in b) m[k] = b[k]; for (k in e) m[k] = e[k]; return m; },
+    get: function (slug) { return MB.teams.all()[slug]; },
+    set: function (slug, obj) { var e = MB.teams.edits(); e[slug] = obj; if (!write(T_EDITS, e)) return false; notify(); return true; },
+    markPublished: function (map) { write(T_PUB, { map: map, until: Date.now() + 15 * 60000 }); write(T_EDITS, {}); notify(); },
+    list: function () { // times que existem nos produtos
+      var m = {}, out = [];
+      products.forEach(function (p) { var s = MB.slug(p.team); if (!m[s]) { m[s] = { slug: s, name: p.team, count: 0 }; out.push(m[s]); } m[s].count++; });
+      out.sort(function (a, b) { return a.name.localeCompare(b.name); }); return out;
+    },
+    info: function (slug, name) { var t = MB.teams.get(slug) || {}; return { nome: t.nome || name, frase: t.frase || '', logo: t.logo || '' }; }
   };
 })();

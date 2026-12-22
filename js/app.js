@@ -21,19 +21,23 @@
     else if (name === 'favoritos') { html = V.favs(); document.title = 'Favoritos — Manto da Bola'; }
     else if (name === 'contato') { html = V.contact(); document.title = 'Contato — Manto da Bola'; }
     else if (name === 'politicas') { html = V.policy(p[1]); document.title = 'Políticas — Manto da Bola'; }
+    else if (name === 'publico') { var po = cfg.publicos.filter(function (x) { return x.id === p[1]; })[0]; html = V.catalog(r, '', po ? po.id : ''); document.title = (po ? po.nome : 'Camisas') + ' — Manto da Bola'; }
+    else if (name === 'time') html = V.team(r, p[1]);
+    else if (name === 'personalizar') { html = V.personalizar(r); document.title = 'Personalizar camisa — Manto da Bola'; }
     else if (name === cfg.rotaAdmin) { html = MB.admin.html(); document.title = 'Painel — Manto da Bola'; }
     else html = V.home();
     var view = $('#view');
     view.innerHTML = html;
     var isAdmin = name === cfg.rotaAdmin;
-    if (!isAdmin && !/^(home|camisas|categoria|camisa|promocoes|combo|favoritos|contato|politicas)$/.test(name)) name = 'home';
+    if (!isAdmin && !/^(home|camisas|categoria|camisa|promocoes|combo|favoritos|contato|politicas|publico|time|personalizar)$/.test(name)) name = 'home';
     if (isAdmin) MB.admin.mount();
     if (lastPath !== r.path) { window.scrollTo(0, 0); view.classList.remove('page-in'); void view.offsetWidth; view.classList.add('page-in'); galIdx = 0; pdpQty = 1; }
     lastPath = r.path;
-    var navKey = (name === 'categoria' || name === 'camisa') ? 'camisas' : name;
+    var navKey = (name === 'categoria' || name === 'camisa' || name === 'publico' || name === 'time') ? 'camisas' : name;
     $$('[data-r]').forEach(function (a) { a.classList.toggle('on', a.dataset.r === navKey); });
     $('#mnav').classList.remove('open');
     reveal(); heroVideo();
+    if (name === 'personalizar' && r.q.get('ver')) setTimeout(function () { var el = $('#sec-' + r.q.get('ver')); if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.pageYOffset - 90, behavior: 'smooth' }); }, 60);
   }
   function heroVideo() {
     var v = $('#heroVideo'); if (!v) return;
@@ -81,15 +85,19 @@
     } else {
       var items = C.items.map(function (it) {
         var ph = !!(MB.store.get(it.id) && MB.hasPhoto(MB.store.get(it.id))) || !!it.image;
-        return '<div class="c-item"><div class="im"><img class="' + (ph ? '' : 'art') + '" src="' + esc(C.image(it)) + '" alt=""></div><div><h4>' + esc(it.team) + '</h4><div class="m">' + esc(it.season) + ' · ' + esc(it.model) + ' · Tam.<b>' + esc(it.size) + '</b></div>' +
-          '<div class="qty"><button data-act="qty-minus" data-key="' + esc(it.key) + '" aria-label="Diminuir">' + I.minus + '</button><span>' + it.qty + '</span><button data-act="qty-plus" data-key="' + esc(it.key) + '" aria-label="Aumentar">' + I.plus + '</button></div></div>' +
-          '<div class="pr"><button class="rm" data-act="remove" data-key="' + esc(it.key) + '" aria-label="Remover">' + I.trash + '</button><span>' + brl(it.price * it.qty) + '</span></div></div>';
+        var cu = it.custom, fee = C.fee(it) * it.qty, extra = '';
+        if (cu) { var t = []; if (cu.nome || cu.numero) t.push('✏️ ' + esc(cu.nome || '') + (cu.numero ? ' · Nº ' + esc(cu.numero) : '')); if (cu.patches) t.push('🏅 ' + cu.patches + ' patch' + (cu.patches > 1 ? 'es' : '')); if (cu.estampa) t.push('🎨 Estampa (valor a combinar)'); extra = '<div class="cu">' + t.join('<br>') + '</div>'; }
+        var tag = C.itemCombo(it) ? '' : ' <em class="tg">preço especial</em>';
+        var qtyHtml = cu ? '<span class="tg2">Personalizada</span>' : '<div class="qty"><button data-act="qty-minus" data-key="' + esc(it.key) + '" aria-label="Diminuir">' + I.minus + '</button><span>' + it.qty + '</span><button data-act="qty-plus" data-key="' + esc(it.key) + '" aria-label="Aumentar">' + I.plus + '</button></div>';
+        return '<div class="c-item"><div class="im"><img class="' + (ph ? '' : 'art') + '" src="' + esc(C.image(it)) + '" alt=""></div><div><h4>' + esc(it.team) + '</h4><div class="m">' + esc(it.season) + ' · ' + esc(it.model) + ' · Tam.<b>' + esc(it.size) + '</b>' + tag + '</div>' + extra + qtyHtml + '</div>' +
+          '<div class="pr"><button class="rm" data-act="remove" data-key="' + esc(it.key) + '" aria-label="Remover">' + I.trash + '</button><span>' + brl(it.price * it.qty + fee) + '</span></div></div>';
       }).join('');
       html = '<div class="c-hd"><h3>Seu carrinho' + (n ? ' <span class="gold-t">(' + n + ')</span>' : '') + '</h3><button class="iconbtn" data-act="close-cart" aria-label="Fechar">' + I.close + '</button></div>' +
         (n ? '<div class="c-promo"><p>' + esc(pr.hint) + '</p><div class="bar"><i style="width:' + Math.round(pr.progress * 100) + '%"></i></div></div><div class="c-body">' + items + '</div>' +
           '<div class="c-ft">' + shipHtml() + '<div class="sum"><span>Subtotal (' + n + ' camisa' + (n > 1 ? 's' : '') + ')</span><span>' + brl(pr.subtotal) + '</span></div>' +
           '<div class="sum disc"><span>Descontos aplicados</span><span>' + (pr.discount ? '− ' + brl(pr.discount) : brl(0)) + '</span></div>' +
-          '<div class="sum"><span>Frete</span><span>a combinar no WhatsApp</span></div><div class="sum tot"><span>Total das camisas</span><b>' + brl(pr.total) + '</b></div><button class="btn btn-gold btn-block" data-act="checkout" style="padding:17px">Finalizar pelo WhatsApp ' + I.arrow + '</button><button class="c-clear" data-act="clear-cart">Esvaziar carrinho</button><p class="c-note">Frete e pagamento combinados direto no WhatsApp.</p></div>' :
+          (pr.custom ? '<div class="sum"><span>Personalização</span><span>' + brl(pr.custom) + '</span></div>' : '') + (pr.estampas ? '<div class="sum"><span>Estampa(s)</span><span>valor a combinar</span></div>' : '') +
+          '<div class="sum"><span>Frete</span><span>a combinar no WhatsApp</span></div><div class="sum tot"><span>' + (pr.custom ? 'Total' : 'Total das camisas') + '</span><b>' + brl(pr.total) + '</b></div><button class="btn btn-gold btn-block" data-act="checkout" style="padding:17px">Finalizar pelo WhatsApp ' + I.arrow + '</button><button class="c-clear" data-act="clear-cart">Esvaziar carrinho</button><p class="c-note">Frete e pagamento combinados direto no WhatsApp.</p></div>' :
           '<div class="c-body"><div class="c-empty">' + I.cart + '<h4>Carrinho vazio</h4><p>Leve 3 camisas por ' + brl(cfg.pacotes[3]) + '!</p><a class="btn btn-gold" href="#/camisas" data-act="close-cart" style="margin-top:20px">Ver camisas</a></div></div>');
     }
     el.innerHTML = html;
@@ -128,24 +136,38 @@
     searchResults(''); setTimeout(function () { $('#sq').focus(); }, 60);
   }
   function closeSearch() { var s = $('#search'); s.classList.remove('open'); s.setAttribute('aria-hidden', 'true'); if (!$('#cart').classList.contains('open') && !$('#modal').classList.contains('open')) document.body.classList.remove('noscroll'); }
+  function matchTeams(q) {
+    var words = MB.norm(q).split(/\s+/).filter(Boolean), map = {}, out = [];
+    if (!words.length) return out;
+    MB.store.visible().forEach(function (p) {
+      var hay = MB.norm(p.team); if (!words.every(function (w) { return hay.indexOf(w) >= 0; })) return;
+      var sl = MB.slug(p.team); if (!map[sl]) { map[sl] = { slug: sl, name: p.team, count: 0 }; out.push(map[sl]); } map[sl].count++;
+    });
+    return out;
+  }
   function searchResults(q) {
     var box = $('#sres'); if (!box) return;
     var words = MB.norm(q).split(/\s+/).filter(Boolean);
     if (!words.length) {
       box.innerHTML = '<div class="s-hint">Sugestões:<div class="chips">' + cfg.categorias.map(function (c) { return '<a class="chip" href="#/categoria/' + c.id + '" data-act="close-search">' + esc(c.curto) + '</a>'; }).join('') + '</div></div>'; return;
     }
-    var res = MB.store.visible().filter(function (p) { var hay = MB.norm([p.team, p.season, p.model, MB.catName(p.category), p.badge].join(' ')); return words.every(function (w) { return hay.indexOf(w) >= 0; }); });
-    box.innerHTML = res.length ? '<div class="s-res">' + res.slice(0, 8).map(function (p) {
+    var teamRows = matchTeams(q).slice(0, 3).map(function (t) {
+      var info = MB.teams.info(t.slug, t.name);
+      return '<a class="s-row s-team" href="#/time/' + t.slug + '" data-act="close-search"><span class="s-logo">' + (info.logo ? '<img src="' + esc(info.logo) + '" alt="">' : '⚽') + '</span><div><b>' + esc(info.nome) + '</b><span>Ver as ' + t.count + ' camisa' + (t.count > 1 ? 's' : '') + ' do time</span></div><b class="gold-t">→</b></a>';
+    }).join('');
+    var res = MB.store.visible().filter(function (p) { var hay = MB.norm([p.team, p.season, p.model, MB.catName(p.category), MB.publicoName(p.publico), p.badge].join(' ')); return words.every(function (w) { return hay.indexOf(w) >= 0; }); });
+    var prod = res.length ? '<div class="s-res">' + res.slice(0, 8).map(function (p) {
       return '<a class="s-row" href="#/camisa/' + p.id + '" data-act="close-search"><img class="' + (MB.hasPhoto(p) ? '' : 'art') + '" src="' + esc(MB.cover(p)) + '" alt=""><div><b>' + esc(p.team) + '</b><span>' + esc(p.season) + ' · ' + esc(p.model) + ' · ' + esc(MB.catName(p.category)) + '</span></div><b class="gold-t">' + brl(p.price) + '</b></a>';
     }).join('') + '</div>' + (res.length > 8 ? '<p class="s-hint"><a class="link" href="#/camisas?q=' + encodeURIComponent(q) + '" data-act="close-search" style="color:var(--gold-l)">Ver todos os ' + res.length + ' resultados →</a></p>' : '') : '<p class="s-hint">Nada encontrado para “' + esc(q) + '”. Tente outro termo ou chame no WhatsApp.</p>';
+    box.innerHTML = (teamRows ? '<div class="s-res" style="margin-bottom:12px">' + teamRows + '</div>' : '') + prod;
   }
 
   /* ---------- Ações ---------- */
   function cardSize(el) { var wrap = el.closest('.card, .pinfo'); var on = wrap && $('.sz.on', wrap); return { wrap: wrap, size: on ? on.dataset.size : '' }; }
-  function addToCart(id, size, qty) {
+  function addToCart(id, size, qty, custom) {
     var p = MB.store.get(id); if (!p) return;
-    C.add(p, size, qty); bump();
-    MB.toast(p.team + ' ' + p.season + ' (' + size + ') adicionada ao carrinho', { action: 'open-cart', label: 'Ver carrinho' });
+    C.add(p, size, qty, custom); bump();
+    MB.toast(p.team + ' ' + p.season + ' (' + size + ')' + (custom ? ' personalizada' : '') + ' adicionada ao carrinho', { action: 'open-cart', label: 'Ver carrinho' });
   }
   function share(id) {
     var p = MB.store.get(id); if (!p) return;
@@ -156,6 +178,26 @@
   function galSet(i) {
     var g = $('.gal'); if (!g) return; var arr = JSON.parse(g.dataset.gal); galIdx = (i + arr.length) % arr.length;
     $('#galImg').src = arr[galIdx]; $$('.thumbs button', g).forEach(function (b, k) { b.classList.toggle('on', k === galIdx); });
+  }
+  function readCustom() {
+    var on = $('#persOn'); if (!on || !on.checked) return null;
+    var nome = $('#persNome').value.trim().toUpperCase(), num = $('#persNum').value.trim(), patches = parseInt($('#persPatchN').textContent, 10) || 0;
+    var pt = $('#persPatchTxt').value.trim(), est = $('#persEst').checked, et = $('#persEstTxt').value.trim();
+    if (!nome && !num && !patches && !est) return { error: 'Preencha nome/número, patches ou estampa — ou desmarque “Quero personalizar”.' };
+    if (num && !/^\d{1,2}$/.test(num)) return { error: 'O número deve ter 1 ou 2 dígitos (de 0 a 99).' };
+    if (est && !et) return { error: 'Descreva a estampa que você quer (ou escolha uma sugestão).' };
+    return { nome: nome, numero: num, patches: patches, patchTxt: pt, estampa: est, estampaTxt: et };
+  }
+  function persUpdate() {
+    var tot = $('#persTotal'); if (!tot) return;
+    var nome = $('#persNome').value.trim(), num = $('#persNum').value.trim(), n = parseInt($('#persPatchN').textContent, 10) || 0, pz = cfg.personalizacao;
+    var v = ((nome || num) ? pz.nomeNumero : 0) + n * pz.patch, est = $('#persEst').checked;
+    tot.innerHTML = 'Personalização: <b>' + brl(v) + '</b>' + (est ? ' <small>+ estampa (valor a combinar)</small>' : '');
+  }
+  function persToggle() {
+    var on = $('#persOn').checked; $('#persBox').classList.toggle('open', on);
+    $('#qtyH').style.display = on ? 'none' : ''; $('#qtyBox').style.display = on ? 'none' : '';
+    if (on) { pdpQty = 1; $('#pdpQty').textContent = 1; } persUpdate();
   }
   function favToggle(id) {
     var on = C.toggleFav(id);
@@ -183,7 +225,10 @@
       case 'toggle-filters': $('#filters').classList.toggle('open'); break;
       case 'pick-size': $$('.sz', t.parentNode).forEach(function (b) { b.classList.remove('on'); }); t.classList.add('on'); break;
       case 'add-card': ctx = cardSize(t); if (!ctx.size) { var sz = $('.sizes', ctx.wrap); sz.classList.remove('shake'); void sz.offsetWidth; sz.classList.add('shake'); MB.toast('Escolha um tamanho primeiro.', { type: 'error' }); break; } addToCart(id, ctx.size, 1); break;
-      case 'add-pdp': ctx = cardSize(t); if (!ctx.size) { var sz2 = $('#pdpSizes'); sz2.classList.remove('shake'); void sz2.offsetWidth; sz2.classList.add('shake'); MB.toast('Escolha um tamanho primeiro.', { type: 'error' }); break; } addToCart(id, ctx.size, pdpQty); break;
+      case 'add-pdp': ctx = cardSize(t); if (!ctx.size) { var sz2 = $('#pdpSizes'); sz2.classList.remove('shake'); void sz2.offsetWidth; sz2.classList.add('shake'); MB.toast('Escolha um tamanho primeiro.', { type: 'error' }); break; } var cu = readCustom(); if (cu && cu.error) { MB.toast(cu.error, { type: 'error', time: 4500 }); break; } addToCart(id, ctx.size, cu ? 1 : pdpQty, cu); break;
+      case 'pers-plus': var pn = $('#persPatchN'); pn.textContent = Math.min(10, (parseInt(pn.textContent, 10) || 0) + 1); persUpdate(); break;
+      case 'pers-minus': var pn2 = $('#persPatchN'); pn2.textContent = Math.max(0, (parseInt(pn2.textContent, 10) || 0) - 1); persUpdate(); break;
+      case 'zoom': MB.modal('<h3 style="font-size:24px">' + esc(t.dataset.title) + '</h3><img src="' + esc(t.dataset.src) + '" alt="" style="width:100%;border-radius:12px;margin-top:10px">', 'wide'); break;
       case 'pdp-minus': pdpQty = Math.max(1, pdpQty - 1); $('#pdpQty').textContent = pdpQty; break;
       case 'pdp-plus': pdpQty = Math.min(20, pdpQty + 1); $('#pdpQty').textContent = pdpQty; break;
       case 'fav': e.preventDefault(); favToggle(id); break;
@@ -212,21 +257,25 @@
   document.addEventListener('submit', function (e) { if (e.target.id === 'coForm') submitOrder(e); });
   document.addEventListener('input', function (e) {
     if (e.target.id === 'sq') searchResults(e.target.value);
+    if (e.target.id === 'persNum') e.target.value = e.target.value.replace(/\D/g, '').slice(0, 2);
+    if (e.target.id === 'persNome' || e.target.id === 'persNum') persUpdate();
     if (e.target.id === 'co-cep') { var d = e.target.value.replace(/\D/g, '').slice(0, 8); e.target.value = d.length > 5 ? d.slice(0, 5) + '-' + d.slice(5) : d; }
     if (e.target.closest && e.target.closest('#coForm')) { var f = e.target.closest('.fld'); if (f) f.classList.remove('err'); }
   });
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') { closeSearch(); closeCart(); MB.closeModal(); $('#mnav').classList.remove('open'); }
-    if (e.key === 'Enter' && e.target.id === 'sq') { var q = e.target.value.trim(); closeSearch(); location.hash = '#/camisas' + (q ? '?q=' + encodeURIComponent(q) : ''); }
+    if (e.key === 'Enter' && e.target.id === 'sq') { var q = e.target.value.trim(), tm = matchTeams(q); closeSearch(); location.hash = tm.length === 1 ? '#/time/' + tm[0].slug : '#/camisas' + (q ? '?q=' + encodeURIComponent(q) : ''); }
     if (parse().parts[0] === 'camisa' && !/INPUT|TEXTAREA|SELECT/.test(e.target.tagName) && $('.gal')) { if (e.key === 'ArrowLeft') galSet(galIdx - 1); if (e.key === 'ArrowRight') galSet(galIdx + 1); }
   });
   document.addEventListener('change', function (e) {
+    if (e.target.id === 'persOn') { persToggle(); return; }
+    if (e.target.id === 'persEst') { persUpdate(); return; }
     if (e.target.hasAttribute && e.target.hasAttribute('data-ship')) {
       if ($('#coForm')) C.saveForm(readForm());
       C.setShip(e.target.value); return;
     }
     var key = e.target.dataset && e.target.dataset.filter; if (!key) return;
-    var r = parse(); location.hash = V.filterUrl(r, key, e.target.value, r.parts[0] === 'categoria' ? r.parts[1] : '');
+    var r = parse(); location.hash = V.filterUrl(r, key, e.target.value, r.parts[0] === 'categoria' ? r.parts[1] : '', r.parts[0] === 'publico' ? r.parts[1] : '');
   });
   var tx = 0;
   document.addEventListener('touchstart', function (e) { if (e.target.closest('#galMain')) tx = e.touches[0].clientX; }, { passive: true });

@@ -44,7 +44,7 @@
   MB.shirtSVG = function (a) {
     a = a || {};
     var c1 = a.c1 || '#2a2b30', c2 = a.c2 || '#c9a24b', c3 = a.c3 || '#111', pat = a.pattern || 'solid';
-    var P = 'M70 18 L46 28 L8 60 L30 92 L50 78 L50 182 L150 182 L150 78 L170 92 L192 60 L154 28 L130 18 Q100 46 70 18 Z';
+    var P = a.tank ? 'M72 18 L64 44 L50 76 L50 182 L150 182 L150 76 L136 44 L128 18 Q100 62 72 18 Z' : 'M70 18 L46 28 L8 60 L30 92 L50 78 L50 182 L150 182 L150 78 L170 92 L192 60 L154 28 L130 18 Q100 46 70 18 Z';
     var d = '', i;
     if (pat === 'stripes') for (i = 1; i < 8; i += 2) d += '<rect x="' + (8 + i * 23) + '" y="0" width="23" height="200" fill="' + c2 + '"/>';
     if (pat === 'hoops') for (i = 0; i < 8; i++) if (i % 2) d += '<rect x="0" y="' + (14 + i * 21) + '" width="200" height="21" fill="' + c2 + '"/>';
@@ -57,13 +57,16 @@
       '<ellipse cx="100" cy="188" rx="62" ry="6" fill="#000" opacity=".35"/>' +
       '<g clip-path="url(#c)"><rect width="200" height="200" fill="' + c1 + '"/>' + d + '<rect width="200" height="200" fill="url(#g)"/></g>' +
       '<path d="' + P + '" fill="none" stroke="#000" stroke-opacity=".4" stroke-width="1.4" stroke-linejoin="round"/>' +
-      '<path d="M70 18 Q100 46 130 18" fill="none" stroke="' + c2 + '" stroke-width="7" stroke-linecap="round"/>' +
-      '<path d="M8 60 L30 92 M192 60 L170 92" stroke="' + c2 + '" stroke-width="6" stroke-linecap="round"/>' +
+      (a.tank ? '<path d="M72 18 Q100 62 128 18" fill="none" stroke="' + c2 + '" stroke-width="6" stroke-linecap="round"/><path d="M64 44 L50 76 M136 44 L150 76" stroke="' + c2 + '" stroke-width="5" stroke-linecap="round"/>' : '<path d="M70 18 Q100 46 130 18" fill="none" stroke="' + c2 + '" stroke-width="7" stroke-linecap="round"/>' +
+      '<path d="M8 60 L30 92 M192 60 L170 92" stroke="' + c2 + '" stroke-width="6" stroke-linecap="round"/>') +
       '<path d="M76 62 h16 v12 q0 8 -8 11 q-8 -3 -8 -11z" fill="' + c2 + '" stroke="#000" stroke-opacity=".25" stroke-width="1"/>' +
       '</svg>';
     return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
   };
-  MB.cover = function (p) { return p.images && p.images[0] ? p.images[0] : MB.shirtSVG(p.art); };
+  MB.artOf = function (p) { var a = {}, k; for (k in (p.art || {})) a[k] = p.art[k]; if (p.category === 'regatas') a.tank = true; return a; };
+  MB.cover = function (p) { return p.images && p.images[0] ? p.images[0] : MB.shirtSVG(MB.artOf(p)); };
+  MB.sizesFor = function (p) { return MB.config.tamanhosPublico[(p && p.publico) || 'masculino'] || MB.config.tamanhos; };
+  MB.publicoName = function (id) { var x = MB.config.publicos.filter(function (u) { return u.id === id; })[0]; return x ? x.nome : 'Masculino'; };
   MB.hasPhoto = function (p) { return !!(p.images && p.images.length); };
 
   /* ---------- Toasts ---------- */
